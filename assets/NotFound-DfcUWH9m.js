@@ -1,0 +1,1 @@
+import{B as e,P as t,o as n}from"./common-BnAM6U9n.js";var r=t();function i(){let t=e();return(0,r.jsxs)(`div`,{className:`page`,children:[(0,r.jsx)(n,{title:t.notFound.title}),(0,r.jsx)(`p`,{children:t.notFound.body}),(0,r.jsx)(`p`,{children:(0,r.jsx)(`a`,{className:`btn btn-primary`,href:`#/`,children:t.notFound.home})})]})}export{i as default};
