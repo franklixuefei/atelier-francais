@@ -1,0 +1,113 @@
+{
+  "$comment": "Worked example for GUIDE.md: an original two-lesson pack with two paths, one of which reuses a built-in lesson. Install it from Lessons → Import pack.",
+  "format": "atelier-francais/course-pack",
+  "formatVersion": 1,
+  "id": "example-weekend-lyon",
+  "revision": 1,
+  "title": { "en": "Example: A weekend in Lyon", "zh": "示例：里昂周末" },
+  "summary": {
+    "en": "A worked example of a course pack: two short original A2 lessons about a weekend away, booking a room and finding your way around the old town.",
+    "zh": "学习包的示例：两课原创 A2 短课，主题是外出度周末：预订房间，以及在老城里找路。"
+  },
+  "author": "Atelier français (worked example)",
+  "source": "Written as an example for the course-pack guide",
+  "license": "Example material bundled with this app; you may copy and adapt it",
+  "goals": [
+    { "en": "Book a room and ask what is included", "zh": "预订房间并询问包含哪些服务" },
+    { "en": "Ask for and follow simple directions", "zh": "问路并听懂简单的指路" }
+  ],
+  "lessons": [
+    {
+      "id": "ex-01",
+      "level": "A2",
+      "title": "Réserver une chambre",
+      "topic": { "en": "Booking a room", "zh": "预订房间" },
+      "practises": { "en": "Asking for a room, the price per night and what is included.", "zh": "询问房间、每晚价格以及包含的服务。" },
+      "words": [
+        { "id": "hotel", "fr": "hôtel", "pos": "noun", "article": "l'", "gender": "m", "meaning": { "en": "hotel", "zh": "酒店；旅馆" }, "example": { "fr": "L’hôtel est près de la gare.", "en": "The hotel is near the station.", "zh": "酒店在火车站附近。" } },
+        { "id": "nuit", "fr": "nuit", "pos": "noun", "article": "la", "gender": "f", "meaning": { "en": "night", "zh": "夜晚；一晚" }, "example": { "fr": "La chambre coûte quatre-vingts euros la nuit.", "en": "The room costs eighty euros a night.", "zh": "房间每晚八十欧元。" } },
+        { "id": "petit-dejeuner", "fr": "petit-déjeuner", "pos": "noun", "article": "le", "gender": "m", "meaning": { "en": "breakfast", "zh": "早餐" }, "example": { "fr": "Le petit-déjeuner est servi à huit heures.", "en": "Breakfast is served at eight.", "zh": "早餐八点供应。" } },
+        { "id": "compris", "fr": "compris", "feminine": "comprise", "pos": "adj", "meaning": { "en": "included", "zh": "包括在内的" }, "example": { "fr": "Le petit-déjeuner est compris ?", "en": "Is breakfast included?", "zh": "包含早餐吗？" } },
+        { "id": "libre", "fr": "libre", "feminine": "libre", "pos": "adj", "meaning": { "en": "free, available", "zh": "空闲的；有空房的" }, "example": { "fr": "Vous avez une chambre libre ce soir ?", "en": "Do you have a room free tonight?", "zh": "今晚还有空房吗？" } },
+        { "id": "arriver", "fr": "arriver", "pos": "verb", "verb": "arriver", "meaning": { "en": "to arrive", "zh": "到达" }, "example": { "fr": "Nous arrivons vendredi soir.", "en": "We arrive on Friday evening.", "zh": "我们星期五晚上到。" } }
+      ],
+      "text": {
+        "title": "À la réception",
+        "paragraphs": [
+          [
+            { "fr": "— Bonsoir. Vous avez une chambre [[libre|libre]] pour deux [[nuits|nuit]] ?", "en": "— Good evening. Do you have a room free for two nights?", "zh": "——晚上好。有两晚的空房吗？" },
+            { "fr": "— Oui, une chambre double à quatre-vingts euros la nuit.", "en": "— Yes, a double room at eighty euros a night.", "zh": "——有，双人间每晚八十欧元。" },
+            { "fr": "— Le [[petit-déjeuner|petit-dejeuner]] est [[compris|compris]] ?", "en": "— Is breakfast included?", "zh": "——包含早餐吗？" },
+            { "fr": "— Oui. Vous [[arrivez|arriver]] à quelle heure ? L’[[hôtel|hotel]] ferme la porte à minuit.", "en": "— Yes. What time will you arrive? The hotel locks the door at midnight.", "zh": "——包含。您几点到？酒店午夜关门。" }
+          ]
+        ]
+      },
+      "verbs": ["arriver", "pouvoir", "vouloir"],
+      "selfCheck": [
+        {
+          "id": "key-points",
+          "prompt": { "en": "What does the guest ask about, and what does the receptionist need to know?", "zh": "客人问了哪些事情？前台需要知道什么？" },
+          "model": {
+            "fr": "Le client demande une chambre pour deux nuits et il veut savoir si le petit-déjeuner est compris. La réceptionniste demande à quelle heure il arrive.",
+            "en": "The guest asks for a room for two nights and wants to know if breakfast is included. The receptionist asks what time he will arrive.",
+            "zh": "客人要一间住两晚的房间，并想知道是否包含早餐。前台问他几点到。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ex-02",
+      "level": "A2",
+      "title": "Dans le Vieux-Lyon",
+      "topic": { "en": "Finding your way in the old town", "zh": "在老城里找路" },
+      "practises": { "en": "Asking for directions and understanding {à droite}, {à gauche} and {tout droit}.", "zh": "问路，并听懂 {à droite}、{à gauche} 和 {tout droit}。" },
+      "words": [
+        { "id": "rue", "fr": "rue", "pos": "noun", "article": "la", "gender": "f", "meaning": { "en": "street", "zh": "街道" }, "example": { "fr": "La rue est très étroite.", "en": "The street is very narrow.", "zh": "这条街很窄。" } },
+        { "id": "pont", "fr": "pont", "pos": "noun", "article": "le", "gender": "m", "meaning": { "en": "bridge", "zh": "桥" }, "example": { "fr": "Traversez le pont et tournez à droite.", "en": "Cross the bridge and turn right.", "zh": "过桥后向右转。" } },
+        { "id": "plan", "fr": "plan", "pos": "noun", "article": "le", "gender": "m", "meaning": { "en": "map (of a town)", "zh": "（城市）地图" }, "example": { "fr": "Tu as un plan de la ville ?", "en": "Do you have a map of the town?", "zh": "你有城市地图吗？" } },
+        { "id": "tout-droit", "fr": "tout droit", "pos": "expr", "meaning": { "en": "straight on", "zh": "一直往前" }, "example": { "fr": "Continuez tout droit jusqu’à la place.", "en": "Carry straight on to the square.", "zh": "一直往前走到广场。" } },
+        { "id": "a-pied", "fr": "à pied", "pos": "expr", "meaning": { "en": "on foot", "zh": "步行" }, "example": { "fr": "La cathédrale est à dix minutes à pied.", "en": "The cathedral is ten minutes on foot.", "zh": "大教堂步行十分钟就到。" } },
+        { "id": "marcher", "fr": "marcher", "pos": "verb", "verb": "marcher", "meaning": { "en": "to walk", "zh": "走路" }, "example": { "fr": "On marche beaucoup dans le Vieux-Lyon.", "en": "You walk a lot in old Lyon.", "zh": "在里昂老城里要走很多路。" } }
+      ],
+      "text": {
+        "title": "Où est la cathédrale ?",
+        "paragraphs": [
+          [
+            { "fr": "Samedi matin, Nadia regarde son [[plan|plan]] devant le [[pont|pont]].", "en": "On Saturday morning, Nadia looks at her map in front of the bridge.", "zh": "星期六早上，娜迪娅站在桥前看地图。" },
+            { "fr": "Elle demande à un passant : « Pardon, la cathédrale, c’est loin ? »", "en": "She asks a passer-by: “Excuse me, is the cathedral far?”", "zh": "她问一位路人：“请问，大教堂远吗？”" },
+            { "fr": "« Non, c’est à cinq minutes [[à pied|a-pied]]. Prenez cette [[rue|rue]], puis allez [[tout droit|tout-droit]]. »", "en": "“No, it’s five minutes on foot. Take this street, then go straight on.”", "zh": "“不远，步行五分钟。走这条街，然后一直往前。”" },
+            { "fr": "Nadia [[marche|marcher]] lentement : elle aime les vieilles maisons du quartier.", "en": "Nadia walks slowly: she likes the old houses in the district.", "zh": "娜迪娅慢慢地走：她喜欢这个街区的老房子。" }
+          ]
+        ]
+      },
+      "verbs": ["marcher", "prendre", "aller"],
+      "selfCheck": [
+        {
+          "id": "directions",
+          "prompt": { "en": "Explain the way to the cathedral in one or two French sentences.", "zh": "用一两句法语说明去大教堂怎么走。" },
+          "model": {
+            "fr": "Il faut prendre la rue devant le pont, puis aller tout droit. La cathédrale est à cinq minutes à pied.",
+            "en": "You take the street in front of the bridge, then go straight on. The cathedral is five minutes on foot.",
+            "zh": "沿桥前的那条街走，然后一直往前。大教堂步行五分钟就到。"
+          }
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "id": "weekend",
+      "label": { "en": "A weekend in Lyon", "zh": "里昂周末" },
+      "focus": { "en": "Travel", "zh": "旅行" },
+      "summary": { "en": "The two example lessons, in order.", "zh": "两课示例课程，按顺序学习。" },
+      "lessons": ["ex-01", "ex-02"]
+    },
+    {
+      "id": "weekend-cafe",
+      "label": { "en": "Lyon weekend, starting at a café", "zh": "里昂周末（从咖啡馆开始）" },
+      "focus": { "en": "Travel", "zh": "旅行" },
+      "summary": { "en": "Shows a path that reuses a built-in lesson: the original {Au café} lesson, then the two example lessons.", "zh": "演示重用内置课程的路径：先学原创课程 {Au café}，再学两课示例。" },
+      "lessons": ["original/a1-03", "ex-01", "ex-02"]
+    }
+  ]
+}

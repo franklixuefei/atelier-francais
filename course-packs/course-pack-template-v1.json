@@ -1,0 +1,90 @@
+{
+  "$comment": "Atelier français course-pack template, format version 1. Replace the placeholder text, keep the structure, and see GUIDE.md for every field. Keys starting with $ are ignored by the app.",
+  "format": "atelier-francais/course-pack",
+  "formatVersion": 1,
+  "id": "my-pack",
+  "revision": 1,
+  "title": { "en": "Replace with the pack title", "zh": "替换为学习包标题" },
+  "summary": {
+    "en": "Replace with one or two sentences: who the pack is for and what it practises.",
+    "zh": "替换为一两句话：学习包适合谁，练习什么。"
+  },
+  "author": "Replace with your name or organisation",
+  "source": "Optional: where the material comes from, e.g. “Written for my evening class”",
+  "license": "Optional: the terms for sharing, e.g. CC BY 4.0",
+  "goals": [
+    { "en": "Replace with a learning goal, e.g. Order food at a market", "zh": "替换为学习目标，例如：在市场买食物" }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-01",
+      "level": "A2",
+      "title": "Titre de la leçon",
+      "topic": { "en": "Replace with the topic", "zh": "替换为主题" },
+      "practises": { "en": "Replace with what the lesson practises.", "zh": "替换为本课练习的内容。" },
+      "words": [
+        {
+          "id": "marche",
+          "fr": "marché",
+          "pos": "noun",
+          "article": "le",
+          "gender": "m",
+          "meaning": { "en": "market", "zh": "市场" },
+          "example": { "fr": "Le samedi, je vais au marché.", "en": "On Saturdays I go to the market.", "zh": "每周六我去市场。" }
+        },
+        {
+          "id": "acheter",
+          "fr": "acheter",
+          "pos": "verb",
+          "verb": "acheter",
+          "meaning": { "en": "to buy", "zh": "买" },
+          "example": { "fr": "J’achète des pommes.", "en": "I’m buying apples.", "zh": "我在买苹果。" }
+        },
+        {
+          "id": "frais",
+          "fr": "frais",
+          "feminine": "fraîche",
+          "pos": "adj",
+          "meaning": { "en": "fresh", "zh": "新鲜的" },
+          "example": { "fr": "Les tomates sont fraîches.", "en": "The tomatoes are fresh.", "zh": "西红柿很新鲜。" }
+        }
+      ],
+      "text": {
+        "title": "Titre du texte",
+        "paragraphs": [
+          [
+            { "fr": "Le samedi, je vais au [[marché|marche]].", "en": "On Saturdays I go to the market.", "zh": "每周六我去市场。" },
+            { "fr": "J’[[achète|acheter]] des légumes [[frais|frais]].", "en": "I buy fresh vegetables.", "zh": "我买新鲜的蔬菜。" }
+          ]
+        ]
+      },
+      "verbs": ["acheter", "aller"],
+      "selfCheck": [
+        {
+          "id": "key-points",
+          "prompt": { "en": "Replace with a question about the text. Mark French in braces, like {le marché}.", "zh": "替换为关于课文的问题。法语片段用花括号标出，例如 {le marché}。" },
+          "model": { "fr": "Replace with a model answer in French.", "en": "Replace with its English translation.", "zh": "替换为中文翻译。" }
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "id": "main",
+      "label": { "en": "Replace with the path name", "zh": "替换为路径名称" },
+      "summary": { "en": "Optional: what this path is for.", "zh": "可选：这条路径的用途。" },
+      "lessons": ["lesson-01"]
+    }
+  ],
+  "media": [],
+  "$mediaExample": {
+    "$comment": "To add audio: put the file in an audio folder next to pack.json, add an entry like this to \"media\", set \"audio\": \"marche-audio\" on the word (or on a word's example, the lesson text or a selfCheck prompt), keep \"transcript\" exactly the French shown, and compress the folder to .zip. No recordings? scripts/audio/fill_pack.py adds clips from the app's own audio sources (see GUIDE.md).",
+    "id": "marche-audio",
+    "file": "audio/marche.mp3",
+    "kind": "recording",
+    "speaker": "Name of the speaker",
+    "source": "Recorded for this pack",
+    "license": "CC BY 4.0",
+    "transcript": "le marché"
+  }
+}

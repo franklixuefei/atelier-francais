@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Hr/2KeU6oaiCDS3dQFfxDdnkCfzTBFd1gN+eLES+qpE='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="A local, lesson-paced French study companion for A1–A2 learners." />
+    <meta name="robots" content="noindex" />
+    <title>Atelier français</title>
+    <script>
+      (function () {
+        var d = document.documentElement;
+        var theme = null;
+        var lang = null;
+        try {
+          theme = new URLSearchParams(window.location.search).get('scoutTheme');
+          if (!theme) {
+            var stored = localStorage.getItem('af-theme');
+            if (stored === 'light' || stored === 'dark') theme = stored;
+          }
+          var l = localStorage.getItem('af-lang');
+          if (l === 'en' || l === 'zh') lang = l;
+        } catch (e) {}
+        if (!theme) theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        if (!lang) lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+        d.setAttribute('data-theme', theme);
+        d.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : 'en');
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-xPHaZOz3.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/common-CNU4grh3.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-YjIHdteF.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Atelier français needs JavaScript to run in this browser.</noscript>
+  </body>
+</html>

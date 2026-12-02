@@ -1,0 +1,2970 @@
+{
+  "pack": "b1-starter",
+  "sources": {
+    "synthesized": {
+      "title": "Generated with Coqui XTTS-v2 (coqui-tts 0.28.0) and its built-in voice “Claribel Dervla”, in French, without voice cloning",
+      "model": "https://huggingface.co/coqui/XTTS-v2/tree/6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+      "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+      "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+      "engine": "https://github.com/idiap/coqui-ai-TTS (coqui-tts 0.28.0, MPL-2.0)",
+      "license": "Coqui Public Model License 1.0.0: non-commercial use only. Anyone who receives these clips must also receive the terms.",
+      "licenseFile": "audio/sources/COQUI-CPML-1.0.0.txt",
+      "licenseCopy": "https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt",
+      "licenseUrl": "https://coqui.ai/cpml.txt (the licence’s original address; no longer resolves)",
+      "edits": "Machine-generated offline before release; trimmed, level normalized, 48 kb/s mono MP3 carrying the licence notice in its copyright and comment tags."
+    },
+    "recording": {
+      "title": "Base Audio Libre de Mots Français (fra-balm-voc), Shtooka Project",
+      "creator": "Nicolas Vion",
+      "year": "2006–2007",
+      "license": "CC BY 2.0 FR",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "url": "http://shtooka.net/audio-base/fra/",
+      "archive": "https://web.archive.org/web/20241229021857/https://packs.shtooka.net/fra-balm-voc/readme.txt",
+      "mirror": "https://fsi-languages.yojik.eu/audiocollections/detailled/fra-balm-voc/",
+      "edits": "FLAC converted to 64 kb/s mono MP3; leading and trailing silence trimmed; level normalized."
+    }
+  },
+  "clips": [
+    {
+      "id": "b1-01-w-colis",
+      "file": "f5f9cc089d2ce8d9.mp3",
+      "utterance": "le colis",
+      "use": "word",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "f5f9cc089d2ce8d99026cbbd859859b6353cdc1da8a975f6efff79459bbef217",
+      "bytes": 6728,
+      "seconds": 0.96,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 1,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "le coulisse.",
+            "werSpoken": 0.5,
+            "seconds": 0.87,
+            "plausibleLength": true
+          },
+          {
+            "seed": 1,
+            "heard": "le colis.",
+            "werSpoken": 0,
+            "seconds": 0.83,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Le colis",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-x-colis",
+      "file": "1cf8d65a8df8b5ab.mp3",
+      "utterance": "Mon colis devait arriver mardi.",
+      "use": "example",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "1cf8d65a8df8b5abfaedb05fd97ad32a3d029f033451c7969090570cd58f77bb",
+      "bytes": 12684,
+      "seconds": 1.94,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "Mon colis devait arriver mardi.",
+            "werSpoken": 0,
+            "seconds": 1.86,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Mon colis devait arriver mardi.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-w-livraison",
+      "file": "03e99e1f53a8687b.mp3",
+      "utterance": "la livraison",
+      "use": "word",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "03e99e1f53a8687bfe17622bc3881bf2d0b6bdebdbf4735773c2af4a056035da",
+      "bytes": 7355,
+      "seconds": 1.06,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "la livraison.",
+            "werSpoken": 0,
+            "seconds": 0.97,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "La livraison",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-x-livraison",
+      "file": "133e863202f32ec1.mp3",
+      "utterance": "La livraison est gratuite à partir de cinquante euros.",
+      "use": "example",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "133e863202f32ec19b7daca2b801c0e2d2849f424c08c55a6173d929fa38f6f8",
+      "bytes": 17073,
+      "seconds": 2.67,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first take (seeds 0–7; for short prompts then seeds 0–3 of two more spellings) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper medium (int8)",
+        "tailTrim": "before checking, a final sound of at most 0.35 s after 0.2 s or more of quiet (under -50 dBFS) is cut (see trim_tail)",
+        "seed": 1,
+        "modelText": "La livraison est gratuite à partir de cinquante euros.",
+        "attempts": [
+          {
+            "seed": 0,
+            "modelText": "La livraison est gratuite à partir de cinquante euros.",
+            "heard": "La livraison est gratuite à partir de 50€.me",
+            "werSpoken": 0.111,
+            "seconds": 2.92,
+            "plausibleLength": true
+          },
+          {
+            "seed": 1,
+            "modelText": "La livraison est gratuite à partir de cinquante euros.",
+            "heard": "La livraison est gratuite à partir de 50 euros.",
+            "werSpoken": 0,
+            "seconds": 2.55,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "La livraison est gratuite à partir de 50 euros.",
+          "wer": 0.111,
+          "werNoAccents": 0.111
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-w-commande",
+      "file": "71620ff058e6a7c4.mp3",
+      "utterance": "la commande",
+      "use": "word",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "71620ff058e6a7c44a6c83960139ebcedc7394d4b32e8037f315b9858af4298c",
+      "bytes": 7669,
+      "seconds": 1.1,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "la commande.",
+            "werSpoken": 0,
+            "seconds": 0.97,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "La commande",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-x-commande",
+      "file": "8e3569323bf29572.mp3",
+      "utterance": "J’ai passé la commande il y a dix jours.",
+      "use": "example",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "8e3569323bf29572b2fabeb627b56e41688af10d093286544d5080d6b63108d1",
+      "bytes": 13155,
+      "seconds": 2.02,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "J'ai passé la commande il y a dix jours.",
+            "werSpoken": 0,
+            "seconds": 1.9,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "J'ai passé la commande il y a dix jours.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-w-delai",
+      "file": "cbb1d9fcb29938c2.mp3",
+      "utterance": "le délai",
+      "use": "word",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "cbb1d9fcb29938c2c8f66ff27740b5e1a7833ab2ce3de242111d7ae8ce9a7fca",
+      "bytes": 5945,
+      "seconds": 0.82,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "le délai.",
+            "werSpoken": 0,
+            "seconds": 0.74,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Le délai.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-x-delai",
+      "file": "971805b7cd2a5003.mp3",
+      "utterance": "Le délai de livraison est de trois jours.",
+      "use": "example",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "971805b7cd2a500352140a64c19dd3a4a2073d5e00297e2864abee526be11301",
+      "bytes": 14095,
+      "seconds": 2.17,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "Le délai de livraison est de trois jours.",
+            "werSpoken": 0,
+            "seconds": 2.04,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Le délai de livraison est de trois jours.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-w-retard",
+      "file": "976aeb35a2170d52.mp3",
+      "utterance": "le retard",
+      "use": "word",
+      "lesson": "b1-01",
+      "kind": "recording",
+      "sha256": "976aeb35a2170d52a4ddcd23fd9d3c509b84560f0bb5633f2a082c35d501fe1f",
+      "bytes": 14209,
+      "seconds": 1.7,
+      "upstream": {
+        "collection": "fra-balm-voc",
+        "file": "fra-e64e8d43.flac",
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/fra-balm-voc/flac/fra-e64e8d43.flac",
+        "sha256": "2cf72e43c0a804a7904610ab73d9a0f2812a5de3c6a433d9e9071971f45f9203",
+        "indexText": "le retard",
+        "recorded": "2007-09-04"
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper small",
+          "heard": "le retard",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "commons": "different-recording",
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-x-retard",
+      "file": "209cf95295dd002c.mp3",
+      "utterance": "Le transporteur s’excuse pour le retard.",
+      "use": "example",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "209cf95295dd002c257c83ad12534039850f54af9d982ba50c8c83c54bdd25e3",
+      "bytes": 13781,
+      "seconds": 2.13,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 7,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "Le transporter s'excuse pour le retard.",
+            "werSpoken": 0.143,
+            "seconds": 1.94,
+            "plausibleLength": true
+          },
+          {
+            "seed": 1,
+            "heard": "Le transporter s'excuse pour le retard.",
+            "werSpoken": 0.143,
+            "seconds": 2.22,
+            "plausibleLength": true
+          },
+          {
+            "seed": 2,
+            "heard": "Le transporter s'excuse pour le retard.",
+            "werSpoken": 0.143,
+            "seconds": 2.18,
+            "plausibleLength": true
+          },
+          {
+            "seed": 3,
+            "heard": "Le transporter s'excuse pour le retard.",
+            "werSpoken": 0.143,
+            "seconds": 1.99,
+            "plausibleLength": true
+          },
+          {
+            "seed": 4,
+            "heard": "Le transporter s'excuse pour le retard.",
+            "werSpoken": 0.143,
+            "seconds": 2.04,
+            "plausibleLength": true
+          },
+          {
+            "seed": 5,
+            "heard": "Le transporter s'excuse pour le retard.",
+            "werSpoken": 0.143,
+            "seconds": 2.13,
+            "plausibleLength": true
+          },
+          {
+            "seed": 6,
+            "heard": "Le transporter s'excuse pour le retard.",
+            "werSpoken": 0.143,
+            "seconds": 1.94,
+            "plausibleLength": true
+          },
+          {
+            "seed": 7,
+            "heard": "Le transporteur s'excuse pour le retard.",
+            "werSpoken": 0,
+            "seconds": 1.99,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Le transporteur s'excuse pour le retard.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-w-abime",
+      "file": "46837cbf9bb3e896.mp3",
+      "utterance": "abîmé",
+      "use": "word",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "46837cbf9bb3e89626bc809de5dfab8b342fdc67537cdc240d73d8bafcdebe70",
+      "bytes": 5631,
+      "seconds": 0.75,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 7,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "Abîmez.",
+            "werSpoken": 1,
+            "seconds": 0.64,
+            "plausibleLength": true
+          },
+          {
+            "seed": 1,
+            "heard": "Abîmer.",
+            "werSpoken": 1,
+            "seconds": 0.69,
+            "plausibleLength": true
+          },
+          {
+            "seed": 2,
+            "heard": "Abumé.",
+            "werSpoken": 1,
+            "seconds": 1.29,
+            "plausibleLength": true
+          },
+          {
+            "seed": 3,
+            "heard": "Abimez.",
+            "werSpoken": 1,
+            "seconds": 1.21,
+            "plausibleLength": true
+          },
+          {
+            "seed": 4,
+            "heard": "Dis-moi.",
+            "werSpoken": 2,
+            "seconds": 1.01,
+            "plausibleLength": true
+          },
+          {
+            "seed": 5,
+            "heard": "Abîmez.",
+            "werSpoken": 1,
+            "seconds": 0.64,
+            "plausibleLength": true
+          },
+          {
+            "seed": 6,
+            "heard": "Abîmez-vous.",
+            "werSpoken": 2,
+            "seconds": 0.93,
+            "plausibleLength": true
+          },
+          {
+            "seed": 7,
+            "heard": "abîmée.",
+            "werSpoken": 0,
+            "seconds": 0.69,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "abîmé",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-x-abime",
+      "file": "09756405a233ad4c.mp3",
+      "utterance": "La boîte est arrivée abîmée.",
+      "use": "example",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "09756405a233ad4c264e7cc66b0dcc5a1b15bad9403278c1abed743c0b25d50e",
+      "bytes": 9550,
+      "seconds": 1.41,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "La boîte est arrivée abîmée.",
+            "werSpoken": 0,
+            "seconds": 1.29,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "La boîte est arrivée abîmée.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-w-echange",
+      "file": "e0a68a034b2ed524.mp3",
+      "utterance": "l’échange",
+      "use": "word",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "e0a68a034b2ed52400bf93dafce14e38a1b879677c62f962422c33cf6f423725",
+      "bytes": 6572,
+      "seconds": 0.92,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first take (seeds 0–7; for short prompts then seeds 0–3 of two more spellings) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper medium (int8)",
+        "tailTrim": "before checking, a final sound of at most 0.35 s after 0.2 s or more of quiet (under -50 dBFS) is cut (see trim_tail)",
+        "seed": 5,
+        "modelText": "l'échange.",
+        "attempts": [
+          {
+            "seed": 0,
+            "modelText": "l'échange.",
+            "heard": "les changent.",
+            "werSpoken": 1,
+            "seconds": 0.83,
+            "plausibleLength": true
+          },
+          {
+            "seed": 1,
+            "modelText": "l'échange.",
+            "heard": "les changent.",
+            "werSpoken": 1,
+            "seconds": 0.79,
+            "plausibleLength": true
+          },
+          {
+            "seed": 2,
+            "modelText": "l'échange.",
+            "heard": "les changent.",
+            "werSpoken": 1,
+            "seconds": 0.83,
+            "plausibleLength": true
+          },
+          {
+            "seed": 3,
+            "modelText": "l'échange.",
+            "heard": "les changent.",
+            "werSpoken": 1,
+            "seconds": 0.79,
+            "plausibleLength": true
+          },
+          {
+            "seed": 4,
+            "modelText": "l'échange.",
+            "heard": "les changent.",
+            "werSpoken": 1,
+            "seconds": 0.93,
+            "plausibleLength": true
+          },
+          {
+            "seed": 5,
+            "modelText": "l'échange.",
+            "heard": "l'échange.",
+            "werSpoken": 0,
+            "seconds": 0.83,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "L'échange.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-x-echange",
+      "file": "13ccc9de8d4afa7e.mp3",
+      "utterance": "Le vendeur propose un échange.",
+      "use": "example",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "13ccc9de8d4afa7edbc0d736563668bde556c80a1e5034dca0194edfa5ad3fa0",
+      "bytes": 12841,
+      "seconds": 1.98,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "Le vendeur propose un échange.",
+            "werSpoken": 0,
+            "seconds": 1.86,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Le vendeur propose un échange.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-w-remboursement",
+      "file": "d4a185d98e707d4a.mp3",
+      "utterance": "le remboursement",
+      "use": "word",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "d4a185d98e707d4aa71f1161668ee32aa0f04f97eaaeb6cc3e7abca4dee19f97",
+      "bytes": 7512,
+      "seconds": 1.07,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "le remboursement.",
+            "werSpoken": 0,
+            "seconds": 0.97,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Le remboursement",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-x-remboursement",
+      "file": "2b6cef4b1c663677.mp3",
+      "utterance": "Je préfère un remboursement complet.",
+      "use": "example",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "2b6cef4b1c663677f7308e7bb8944acea47bbcb4ec8ad1013659e63966e15138",
+      "bytes": 13938,
+      "seconds": 2.14,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "Je préfère un remboursement complet.",
+            "werSpoken": 0,
+            "seconds": 2.04,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Je préfère un remboursement complet.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-w-reclamation",
+      "file": "1241aaf92d22919a.mp3",
+      "utterance": "la réclamation",
+      "use": "word",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "1241aaf92d22919ad75c4a24c1ee0ebf8eeb98d45ffbac36f4d9fe5b702b9367",
+      "bytes": 8923,
+      "seconds": 1.32,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "la réclamation.",
+            "werSpoken": 0,
+            "seconds": 1.25,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "La réclamation",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-x-reclamation",
+      "file": "d548a74f51047ba3.mp3",
+      "utterance": "Vous pouvez faire une réclamation en ligne.",
+      "use": "example",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "d548a74f51047ba3ccea25ff1d7842d5265230276f26ee505e0d61398af4ff7d",
+      "bytes": 15349,
+      "seconds": 2.38,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "Vous pouvez faire une réclamation en ligne.",
+            "werSpoken": 0,
+            "seconds": 2.27,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Vous pouvez faire une réclamation en ligne.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-w-pourtant",
+      "file": "87fb20eb12c82551.mp3",
+      "utterance": "pourtant",
+      "use": "word",
+      "lesson": "b1-01",
+      "kind": "recording",
+      "sha256": "87fb20eb12c82551f745b0756ab60beaeb9a807d6ed5e2a57cad5162dd250f2d",
+      "bytes": 10656,
+      "seconds": 1.26,
+      "upstream": {
+        "collection": "fra-balm-voc",
+        "file": "fra-6d2f38f8.flac",
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/fra-balm-voc/flac/fra-6d2f38f8.flac",
+        "sha256": "8347ef4ac84d811bc3dff06e679948ba999c26d7afdf3ed7a53b342c58a4b02a",
+        "indexText": "pourtant",
+        "recorded": "2006-07-06"
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper small",
+          "heard": "Pourtant...",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "commons": "same-recording",
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-x-pourtant",
+      "file": "8ac22e450628673d.mp3",
+      "utterance": "Le site promet une livraison rapide ; pourtant, j’attends toujours.",
+      "use": "example",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "8ac22e450628673d0cd43a4e4bcb4bc9b538fed9b94ae95d8aca2381c848c883",
+      "bytes": 27261,
+      "seconds": 4.38,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 1,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "Le site promet une hygraison rapide. Pourtant, j'attends toujours.",
+            "werSpoken": 0.1,
+            "seconds": 3.99,
+            "plausibleLength": true
+          },
+          {
+            "seed": 1,
+            "heard": "Le site promet une livraison rapide. Pourtant, j'attends toujours.",
+            "werSpoken": 0,
+            "seconds": 4.27,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Le site promet une livraison rapide. Pourtant, j'attends toujours.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-w-cest-pourquoi",
+      "file": "c6dfc3d2f096e514.mp3",
+      "utterance": "c’est pourquoi",
+      "use": "word",
+      "lesson": "b1-01",
+      "kind": "recording",
+      "sha256": "c6dfc3d2f096e514cadf784de5d94ad4ed73de6943331edd4f98b7f3f7ac3517",
+      "bytes": 13373,
+      "seconds": 1.6,
+      "upstream": {
+        "collection": "fra-balm-voc",
+        "file": "fra-bc05d912.flac",
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/fra-balm-voc/flac/fra-bc05d912.flac",
+        "sha256": "d42496d733da3e5ad9a2de569fc9a0d1062a0f4299922c5642e39295220671ef",
+        "indexText": "c'est pourquoi",
+        "recorded": "2007-09-01"
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper small",
+          "heard": "C'est pourquoi ?",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "commons": "same-recording",
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-x-cest-pourquoi",
+      "file": "761355062793a965.mp3",
+      "utterance": "La boîte est abîmée, c’est pourquoi je demande un échange.",
+      "use": "example",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "761355062793a965c09ec58c7dac6021178d7e49a62cf83e31db7466e1426d71",
+      "bytes": 17386,
+      "seconds": 2.72,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "La boîte est abîmée, c'est pourquoi je demande un échange.",
+            "werSpoken": 0,
+            "seconds": 2.59,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "La boîte est abîmée, c'est pourquoi je demande un échange.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-text",
+      "file": "7b6cbb63dfd4d347.mp3",
+      "utterance": "— Service client, bonjour. Je vous écoute. — Bonjour. J’ai passé une commande le 3 mars, mais mon colis n’est toujours pas arrivé. Le site annonçait un délai de trois jours ; pourtant, j’attends depuis une semaine. — Je suis désolé pour ce retard. D’après le suivi, la livraison a eu lieu hier, chez votre voisin. — Chez mon voisin ? Il me l’a apporté ce matin : la boîte est abîmée et le vase à l’intérieur est cassé. — Dans ce cas, je vous propose deux solutions : un échange avec un nouveau vase, livré en quarante-huit heures, ou un remboursement complet. — C’est un cadeau pour l’anniversaire de ma sœur, samedi, c’est pourquoi je préfère l’échange. — Très bien. J’enregistre votre réclamation et vous allez recevoir un e-mail de confirmation.",
+      "use": "passage",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "7b6cbb63dfd4d3471520b7f2ba9e06d09986f682c46a42d959cbedb7dc59c25f",
+      "bytes": 265184,
+      "seconds": 44.03,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first take (seeds 0–7; for short prompts then seeds 0–3 of two more spellings) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper medium (int8)",
+        "tailTrim": "before checking, a final sound of at most 0.35 s after 0.2 s or more of quiet (under -50 dBFS) is cut (see trim_tail)",
+        "sentences": [
+          {
+            "text": "— Service client, bonjour. Je vous écoute.",
+            "modelText": "Service client, bonjour. Je vous écoute.",
+            "seed": 0,
+            "attempts": [
+              {
+                "seed": 0,
+                "modelText": "Service client, bonjour. Je vous écoute.",
+                "heard": "Service client bonjour, je vous écoute.",
+                "werSpoken": 0,
+                "seconds": 2.45,
+                "plausibleLength": true
+              }
+            ]
+          },
+          {
+            "text": "— Bonjour. J’ai passé une commande le 3 mars, mais mon colis n’est toujours pas arrivé.",
+            "modelText": "Bonjour. J'ai passé une commande le 3 mars, mais mon colis n'est toujours pas arrivé.",
+            "seed": 0,
+            "attempts": [
+              {
+                "seed": 0,
+                "modelText": "Bonjour. J'ai passé une commande le 3 mars, mais mon colis n'est toujours pas arrivé.",
+                "heard": "Bonjour, j'ai passé une commande le 3 mars, mais mon colis n'est toujours pas arrivé.",
+                "werSpoken": 0,
+                "seconds": 4.54,
+                "plausibleLength": true
+              }
+            ]
+          },
+          {
+            "text": "Le site annonçait un délai de trois jours ; pourtant, j’attends depuis une semaine.",
+            "modelText": "Le site annonçait un délai de trois jours ; pourtant, j'attends depuis une semaine.",
+            "seed": 0,
+            "attempts": [
+              {
+                "seed": 0,
+                "modelText": "Le site annonçait un délai de trois jours ; pourtant, j'attends depuis une semaine.",
+                "heard": "Le site annonçait un délai de trois jours. Pourtant, j'attends depuis une semaine.",
+                "werSpoken": 0,
+                "seconds": 4.54,
+                "plausibleLength": true
+              }
+            ]
+          },
+          {
+            "text": "— Je suis désolé pour ce retard. D’après le suivi, la livraison a eu lieu hier, chez votre voisin.",
+            "modelText": "Je suis désolé pour ce retard. D'après le suivi, la livraison a eu lieu hier, chez votre voisin.",
+            "seed": 0,
+            "attempts": [
+              {
+                "seed": 0,
+                "modelText": "Je suis désolé pour ce retard. D'après le suivi, la livraison a eu lieu hier, chez votre voisin.",
+                "heard": "Je suis désolée pour ce retard. D'après le suivi, la livraison a eu lieu hier chez votre voisin.",
+                "werSpoken": 0,
+                "seconds": 5.8,
+                "plausibleLength": true
+              }
+            ]
+          },
+          {
+            "text": "— Chez mon voisin ? Il me l’a apporté ce matin : la boîte est abîmée et le vase à l’intérieur est cassé.",
+            "modelText": "Chez mon voisin ? Il me l'a apporté ce matin : la boîte est abîmée et le vase à l'intérieur est cassé.",
+            "seed": 1,
+            "attempts": [
+              {
+                "seed": 0,
+                "modelText": "Chez mon voisin ? Il me l'a apporté ce matin : la boîte est abîmée et le vase à l'intérieur est cassé.",
+                "heard": "Mon voisin, il me l'a porté ce matin, la boîte est abîmée et le vase à l'intérieur est cassé.",
+                "werSpoken": 0.091,
+                "seconds": 5.06,
+                "plausibleLength": true
+              },
+              {
+                "seed": 1,
+                "modelText": "Chez mon voisin ? Il me l'a apporté ce matin : la boîte est abîmée et le vase à l'intérieur est cassé.",
+                "heard": "chez mon voisin, il me l'a apporté ce matin. La boîte est abîmée et le vase à l'intérieur est cassé.",
+                "werSpoken": 0,
+                "seconds": 5.85,
+                "plausibleLength": true
+              }
+            ]
+          },
+          {
+            "text": "— Dans ce cas, je vous propose deux solutions : un échange avec un nouveau vase, livré en quarante-huit heures, ou un remboursement complet.",
+            "modelText": "Dans ce cas, je vous propose deux solutions : un échange avec un nouveau vase, livré en quarante-huit heures, ou un remboursement complet.",
+            "seed": 0,
+            "attempts": [
+              {
+                "seed": 0,
+                "modelText": "Dans ce cas, je vous propose deux solutions : un échange avec un nouveau vase, livré en quarante-huit heures, ou un remboursement complet.",
+                "heard": "Dans ce cas, je vous propose deux solutions, un échange avec un nouveau vase livré en 48 heures ou un remboursement complet.",
+                "werSpoken": 0,
+                "seconds": 7.29,
+                "plausibleLength": true
+              }
+            ]
+          },
+          {
+            "text": "— C’est un cadeau pour l’anniversaire de ma sœur, samedi, c’est pourquoi je préfère l’échange.",
+            "modelText": "C'est un cadeau pour l'anniversaire de ma sœur, samedi, c'est pourquoi je préfère l'échange.",
+            "seed": 0,
+            "attempts": [
+              {
+                "seed": 0,
+                "modelText": "C'est un cadeau pour l'anniversaire de ma sœur, samedi, c'est pourquoi je préfère l'échange.",
+                "heard": "C'est un cadeau pour l'anniversaire de ma sœur samedi, c'est pourquoi je préfère l'échange.",
+                "werSpoken": 0,
+                "seconds": 4.27,
+                "plausibleLength": true
+              }
+            ]
+          },
+          {
+            "text": "— Très bien. J’enregistre votre réclamation et vous allez recevoir un e-mail de confirmation.",
+            "modelText": "Très bien. J'enregistre votre réclamation et vous allez recevoir un e-mail de confirmation.",
+            "seed": 0,
+            "attempts": [
+              {
+                "seed": 0,
+                "modelText": "Très bien. J'enregistre votre réclamation et vous allez recevoir un e-mail de confirmation.",
+                "heard": "Très bien. J'enregistre votre réclamation et vous allez recevoir un e-mail de confirmation.",
+                "werSpoken": 0,
+                "seconds": 5.58,
+                "plausibleLength": true,
+                "trimmedTail": 1.19
+              }
+            ]
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "service client bonjour je vous écoute bonjour j'ai passé une commande le 3 mars mais mon colis n'est toujours pas arrivé le site annonçait un délai de trois jours pourtant j'attends depuis une semaine je suis désolé pour ce retard d'après le suivi la livraison a eu lieu hier chez votre voisin chez mon voisin il me l'a apporté ce matin la boîte est abimée et le vase à l'intérieur est cassé dans ce cas je vous propose deux solutions un échange avec un nouveau vase livré en 48 heures ou un remboursement complet c'est un cadeau pour l'anniversaire de ma soeur samedi c'est pourquoi je préfère l'échange très bien j'enregistre votre réclamation et vous allez recevoir un email de confirmation",
+          "wer": 0.045,
+          "werNoAccents": 0.037
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-sc-key-points",
+      "file": "b487b5638e220531.mp3",
+      "utterance": "Le colis n’est pas arrivé dans le délai annoncé. En fait, il a été livré chez le voisin, mais la boîte est abîmée et le vase est cassé. Le service client propose un échange livré en quarante-huit heures ou un remboursement complet.",
+      "use": "selfcheck",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "b487b5638e2205311698bf2224fd937997c72639665065960468564101ef821c",
+      "bytes": 81648,
+      "seconds": 13.44,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "Le colis n'est pas arrivé dans le délai annoncé. En fait, il a été livré chez le voisin, mais la boîte est abîmée et le vase est cassée. Le service client propose un échange livré en 48 heures ou un remboursement complet.",
+            "werSpoken": 0,
+            "seconds": 13.32,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Le colis n'est pas arrivé dans le délai annoncé. En fait, il a été livré chez le voisin, mais la boîte est abîmée et le vase est cassé. Le service client propose un échange livré en 48 heures ou un remboursement complet.",
+          "wer": 0.045,
+          "werNoAccents": 0.045
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-01-sc-explain-choice",
+      "file": "31b0ba3b85529b75.mp3",
+      "utterance": "À sa place, je choisirais le remboursement. D’abord, le nouveau vase n’arrivera peut-être pas avant samedi. L’échange semble rapide ; pourtant, le premier colis avait déjà du retard. C’est pourquoi je préfère demander un remboursement et acheter un cadeau dans un magasin près de chez moi.",
+      "use": "selfcheck",
+      "lesson": "b1-01",
+      "kind": "synthesized",
+      "sha256": "31b0ba3b85529b75dfda28ab18617ce9ba6118dd0f86b1120304ba302985aa9e",
+      "bytes": 117070,
+      "seconds": 19.34,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "à sa place, je choisirais le remboursement. D'abord, le nouveau vase n'arrivera peut-être pas avant samedi. L'échange semble rapide. Pourtant, le premier colis avait déjà du retard. C'est pourquoi je préfère demander un remboursement et acheter un cadeau dans un magasin près de chez moi.",
+            "werSpoken": 0,
+            "seconds": 19.18,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "À sa place, je choisirai le remboursement. D'abord, le nouveau vase n'arrivera peut-être pas avant samedi. L'échange semble rapide. Pourtant, le premier colis avait déjà du retard. C'est pourquoi je préfère demander un remboursement et acheter un cadeau dans un magasin près de chez moi.",
+          "wer": 0.02,
+          "werNoAccents": 0.02
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-w-trajet",
+      "file": "032ed8863d86bb7c.mp3",
+      "utterance": "le trajet",
+      "use": "word",
+      "lesson": "b1-02",
+      "kind": "synthesized",
+      "sha256": "032ed8863d86bb7c4f09024ff85be6f3fba1bb7d66f779f7b304415e2361b6fb",
+      "bytes": 7199,
+      "seconds": 1.03,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first take (seeds 0–7; for short prompts then seeds 0–3 of two more spellings) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper medium (int8)",
+        "tailTrim": "before checking, a final sound of at most 0.35 s after 0.2 s or more of quiet (under -50 dBFS) is cut (see trim_tail)",
+        "seed": 4,
+        "modelText": "le trajet.",
+        "attempts": [
+          {
+            "seed": 0,
+            "modelText": "le trajet.",
+            "heard": "Le trajet est en ligne. En serre ou bien en ligne ?",
+            "werSpoken": 4.5,
+            "seconds": 3.43,
+            "plausibleLength": false
+          },
+          {
+            "seed": 1,
+            "modelText": "le trajet.",
+            "heard": "Le trajet est non.",
+            "werSpoken": 1,
+            "seconds": 1.04,
+            "plausibleLength": true,
+            "trimmedTail": 0.68
+          },
+          {
+            "seed": 2,
+            "modelText": "le trajet.",
+            "heard": "Le trajet Penning Ne ressemblez pas au jour aidé",
+            "werSpoken": 3.5,
+            "seconds": 3.38,
+            "plausibleLength": false
+          },
+          {
+            "seed": 3,
+            "modelText": "le trajet.",
+            "heard": "Le trajet s'y menait.",
+            "werSpoken": 1.5,
+            "seconds": 1.25,
+            "plausibleLength": true
+          },
+          {
+            "seed": 4,
+            "modelText": "le trajet.",
+            "heard": "Le trajet",
+            "werSpoken": 0,
+            "seconds": 0.81,
+            "plausibleLength": true,
+            "trimmedTail": 0.67
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Le trajet",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-x-trajet",
+      "file": "addebbf5ba5e6a27.mp3",
+      "utterance": "Le trajet dure trois heures en train.",
+      "use": "example",
+      "lesson": "b1-02",
+      "kind": "synthesized",
+      "sha256": "addebbf5ba5e6a27dcce5fd2d3dc0a61a5116e7a1c68fe5e7eeaf79519a21fa1",
+      "bytes": 11587,
+      "seconds": 1.77,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "Le trajet dure 3 heures en train.",
+            "werSpoken": 0,
+            "seconds": 1.66,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Le trajet dure trois heures en train.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-w-covoiturage",
+      "file": "e587ee492a65a3ec.mp3",
+      "utterance": "le covoiturage",
+      "use": "word",
+      "lesson": "b1-02",
+      "kind": "synthesized",
+      "sha256": "e587ee492a65a3ecf6d790880bdf4645b9ed8db7e52d6ccb10a2cd1a87497eae",
+      "bytes": 9236,
+      "seconds": 1.37,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first take (seeds 0–7; for short prompts then seeds 0–3 of two more spellings) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper medium (int8)",
+        "tailTrim": "before checking, a final sound of at most 0.35 s after 0.2 s or more of quiet (under -50 dBFS) is cut (see trim_tail)",
+        "seed": 3,
+        "modelText": "le covoiturage.",
+        "attempts": [
+          {
+            "seed": 0,
+            "modelText": "le covoiturage.",
+            "heard": "Le covoiturage mince.",
+            "werSpoken": 0.5,
+            "seconds": 1.76,
+            "plausibleLength": true
+          },
+          {
+            "seed": 1,
+            "modelText": "le covoiturage.",
+            "heard": "lecovoiturage.me",
+            "werSpoken": 1,
+            "seconds": 1.39,
+            "plausibleLength": true
+          },
+          {
+            "seed": 2,
+            "modelText": "le covoiturage.",
+            "heard": "Le covoiturage noir",
+            "werSpoken": 0.5,
+            "seconds": 1.53,
+            "plausibleLength": true
+          },
+          {
+            "seed": 3,
+            "modelText": "le covoiturage.",
+            "heard": "le covoiturage.",
+            "werSpoken": 0,
+            "seconds": 1.17,
+            "plausibleLength": true,
+            "trimmedTail": 0.59
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Le covoiturage",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-x-covoiturage",
+      "file": "844813decdd5e172.mp3",
+      "utterance": "Le covoiturage coûte moins cher que le train.",
+      "use": "example",
+      "lesson": "b1-02",
+      "kind": "synthesized",
+      "sha256": "844813decdd5e17209af60377788af07fea394118bb21b4a4e2f12800c75fc2f",
+      "bytes": 16446,
+      "seconds": 2.57,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "Le covoiturage coûte moins cher que le train.",
+            "werSpoken": 0,
+            "seconds": 2.45,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Le covoiturage coûte moins cher que le train.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-w-avantage",
+      "file": "15e1663644228057.mp3",
+      "utterance": "l’avantage",
+      "use": "word",
+      "lesson": "b1-02",
+      "kind": "recording",
+      "sha256": "15e166364422805769cc5f8af5581a88cce15dfd4777258edf4fabc4a3043025",
+      "bytes": 11283,
+      "seconds": 1.34,
+      "upstream": {
+        "collection": "fra-balm-voc",
+        "file": "fra-02becd6e.flac",
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/fra-balm-voc/flac/fra-02becd6e.flac",
+        "sha256": "eb3181e51f17271e9aae5338abd2f4df1dbfa2a2403b9e7a107daf4ce6f52631",
+        "indexText": "l'avantage",
+        "recorded": "2006-06-10"
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper small",
+          "heard": "L'AVENTAGE",
+          "wer": 0.5,
+          "werNoAccents": 0.5
+        },
+        "asrRecheck": {
+          "model": "faster-whisper medium, 1 s padding",
+          "heard": "L'AVANTAGE",
+          "wer": 0
+        },
+        "commons": "same-recording",
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-x-avantage",
+      "file": "651a61f228d05677.mp3",
+      "utterance": "Le grand avantage du train, c’est le confort.",
+      "use": "example",
+      "lesson": "b1-02",
+      "kind": "synthesized",
+      "sha256": "651a61f228d05677375a815c9b7a1f971404876ed00582bf12a313e5d10f2eab",
+      "bytes": 18640,
+      "seconds": 2.92,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "Le grand avantage du train, c'est le confort.",
+            "werSpoken": 0,
+            "seconds": 2.78,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Le grand avantage du train, c'est le confort.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-w-inconvenient",
+      "file": "4d9ebdd447a7faa6.mp3",
+      "utterance": "l’inconvénient",
+      "use": "word",
+      "lesson": "b1-02",
+      "kind": "synthesized",
+      "sha256": "4d9ebdd447a7faa633daa6634dc738a46be570c13ecb114a4d62cf2a283dce9a",
+      "bytes": 7512,
+      "seconds": 1.07,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "l'inconvénient.",
+            "werSpoken": 0,
+            "seconds": 0.97,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "L'inconvénient",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-x-inconvenient",
+      "file": "3c8ae648b7de04e1.mp3",
+      "utterance": "L’inconvénient, c’est le prix du billet.",
+      "use": "example",
+      "lesson": "b1-02",
+      "kind": "synthesized",
+      "sha256": "3c8ae648b7de04e1b6b01d7c5e6a333544c0fe9012d2b8f4d45b3597d1171878",
+      "bytes": 14879,
+      "seconds": 2.3,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "L'inconvénient, c'est le prix du billet.",
+            "werSpoken": 0,
+            "seconds": 2.18,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "L'inconvénient, c'est le prix du billet.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-w-correspondance",
+      "file": "9f621bda89d41791.mp3",
+      "utterance": "la correspondance",
+      "use": "word",
+      "lesson": "b1-02",
+      "kind": "recording",
+      "sha256": "9f621bda89d41791ce59d7bf25138d69e91e3d0b452e4ea4286b62d8e17d250f",
+      "bytes": 12328,
+      "seconds": 1.47,
+      "upstream": {
+        "collection": "fra-balm-voc",
+        "file": "fra-4427444a.flac",
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/fra-balm-voc/flac/fra-4427444a.flac",
+        "sha256": "cb6463a5707f6eaa807e002a663073b5b2ac0b8f2291fc3a29c856ba4bbe728e",
+        "indexText": "la correspondance",
+        "recorded": "2006-06-10"
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper small",
+          "heard": "la correspondance.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "commons": "same-recording",
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-x-correspondance",
+      "file": "fa39d2b95628217a.mp3",
+      "utterance": "Il y a une correspondance à Lyon.",
+      "use": "example",
+      "lesson": "b1-02",
+      "kind": "synthesized",
+      "sha256": "fa39d2b95628217a92e1451bb4a28ba65d095a73932b889707b7023eb49e3ce2",
+      "bytes": 11744,
+      "seconds": 1.77,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "Il y a une correspondance à Lyon.",
+            "werSpoken": 0,
+            "seconds": 1.66,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Il y a une correspondance à Lyon.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-w-ponctuel",
+      "file": "1d9a673189cf4f8e.mp3",
+      "utterance": "ponctuel",
+      "use": "word",
+      "lesson": "b1-02",
+      "kind": "recording",
+      "sha256": "1d9a673189cf4f8e81560852c435d46e0578046612009c8cce5239f561435359",
+      "bytes": 9194,
+      "seconds": 1.07,
+      "upstream": {
+        "collection": "fra-balm-voc",
+        "file": "fra-b2093ea3.flac",
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/fra-balm-voc/flac/fra-b2093ea3.flac",
+        "sha256": "a15e9581bd223f8e1c1d3d4e0819e25132f9c772054e37ff209d6e33ad17c8d8",
+        "indexText": "ponctuel",
+        "recorded": "2006-07-06"
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper small",
+          "heard": "ponctuel.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "commons": "same-recording",
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-x-ponctuel",
+      "file": "71b61a01d0d38f89.mp3",
+      "utterance": "Le conducteur n’est pas toujours ponctuel.",
+      "use": "example",
+      "lesson": "b1-02",
+      "kind": "synthesized",
+      "sha256": "71b61a01d0d38f895a81236c87378e6e949e3d7b7aed187b2bba60dc3619e561",
+      "bytes": 14252,
+      "seconds": 2.21,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "Le conducteur n'est pas toujours ponctuel.",
+            "werSpoken": 0,
+            "seconds": 2.08,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Le conducteur n'est pas toujours ponctuel.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-w-economique",
+      "file": "bf97159c88948657.mp3",
+      "utterance": "économique",
+      "use": "word",
+      "lesson": "b1-02",
+      "kind": "recording",
+      "sha256": "bf97159c8894865747c7e8b0a5590b566ef2559f4757be1a029648c73d8ca85e",
+      "bytes": 14418,
+      "seconds": 1.75,
+      "upstream": {
+        "collection": "fra-balm-voc",
+        "file": "fra-55a04eb1.flac",
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/fra-balm-voc/flac/fra-55a04eb1.flac",
+        "sha256": "2864ee514d0f45f72a90649c00cfb750640d3ea8393315211901339279937d74",
+        "indexText": "économique",
+        "recorded": "2007-09-04"
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper small",
+          "heard": "Économique",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "commons": "same-recording",
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-x-economique",
+      "file": "b9909f3fef81a5e8.mp3",
+      "utterance": "C’est la solution la plus économique.",
+      "use": "example",
+      "lesson": "b1-02",
+      "kind": "synthesized",
+      "sha256": "b9909f3fef81a5e8511250041264cdd6a72ba6f6158068879aa2900faa0999e1",
+      "bytes": 19894,
+      "seconds": 3.13,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 1,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "C'est la solution la plus économique, PENTOIN.",
+            "werSpoken": 0.143,
+            "seconds": 2.87,
+            "plausibleLength": true
+          },
+          {
+            "seed": 1,
+            "heard": "C'est la solution la plus économique.",
+            "werSpoken": 0,
+            "seconds": 3.01,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "C'est la solution la plus économique.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-w-reservation",
+      "file": "7b885fb5a080e4be.mp3",
+      "utterance": "la réservation",
+      "use": "word",
+      "lesson": "b1-02",
+      "kind": "synthesized",
+      "sha256": "7b885fb5a080e4bed29fed5810115b9c0be19b82130e157beb8f0757cded4eb1",
+      "bytes": 8139,
+      "seconds": 1.18,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "la réservation.",
+            "werSpoken": 0,
+            "seconds": 1.11,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "La réservation",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-x-reservation",
+      "file": "8c751dec53e2126e.mp3",
+      "utterance": "La réservation est remboursable jusqu’à la veille.",
+      "use": "example",
+      "lesson": "b1-02",
+      "kind": "synthesized",
+      "sha256": "8c751dec53e2126e72925e500685bff3612059f6ec263f5dcfcdf7fd52174064",
+      "bytes": 14879,
+      "seconds": 2.3,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "La réservation est remboursable jusqu'à la veille.",
+            "werSpoken": 0,
+            "seconds": 2.18,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "La réservation est remboursable jusqu'à la veille.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-w-en-revanche",
+      "file": "3d3b116474781b2a.mp3",
+      "utterance": "en revanche",
+      "use": "word",
+      "lesson": "b1-02",
+      "kind": "recording",
+      "sha256": "3d3b116474781b2a4b11ef688428f74b86324b40b3bea6b986be23a2fdc36f20",
+      "bytes": 14418,
+      "seconds": 1.75,
+      "upstream": {
+        "collection": "fra-balm-voc",
+        "file": "fra-489df949.flac",
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/fra-balm-voc/flac/fra-489df949.flac",
+        "sha256": "6cb34819fc2d84888c15e0860bb89b19082894db3682fd9f2611f1d0593d9df9",
+        "indexText": "en revanche",
+        "recorded": "2007-09-01"
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper small",
+          "heard": "en revanche",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "commons": "same-recording",
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-x-en-revanche",
+      "file": "b5d4764370675ebf.mp3",
+      "utterance": "Le train est rapide ; en revanche, il est cher.",
+      "use": "example",
+      "lesson": "b1-02",
+      "kind": "synthesized",
+      "sha256": "b5d4764370675ebfde045c38d4d21a30f3f5fc79ab24647f2681bc0e004f138f",
+      "bytes": 18640,
+      "seconds": 2.94,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "Le train est rapide. En revanche, il est cher.",
+            "werSpoken": 0,
+            "seconds": 2.78,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Le train est rapide. En revanche, il est cher.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-w-finalement",
+      "file": "5c3488a691286c80.mp3",
+      "utterance": "finalement",
+      "use": "word",
+      "lesson": "b1-02",
+      "kind": "recording",
+      "sha256": "5c3488a691286c808471fe3c04c1bdd8b0b766a4f4a40f78cbf5dc24214fedb3",
+      "bytes": 9194,
+      "seconds": 1.08,
+      "upstream": {
+        "collection": "fra-balm-voc",
+        "file": "fra-22b13c63.flac",
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/fra-balm-voc/flac/fra-22b13c63.flac",
+        "sha256": "7aeb315e14e6c085bf45c08898d2d10705576950de64b77a8600bd50a70d5b6e",
+        "indexText": "finalement",
+        "recorded": "2006-07-01"
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper small",
+          "heard": "Finalement.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "commons": "same-recording",
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-x-finalement",
+      "file": "5bf065e036eff2ca.mp3",
+      "utterance": "Finalement, j’ai choisi le train.",
+      "use": "example",
+      "lesson": "b1-02",
+      "kind": "synthesized",
+      "sha256": "5bf065e036eff2ca442cdbe90ad3481e923b8b03e08b84d9cf6d69a4283960c8",
+      "bytes": 15035,
+      "seconds": 2.34,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first seed (0–7) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "attempts": [
+          {
+            "seed": 0,
+            "heard": "Finalement, j'ai choisi le train.",
+            "werSpoken": 0,
+            "seconds": 2.22,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Finalement, j'ai choisi le train.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-text",
+      "file": "6b2064b0c78898f2.mp3",
+      "utterance": "Samedi prochain, Inès doit aller à Marseille pour le mariage de sa cousine. Elle hésite entre le train et le covoiturage, alors elle compare les deux solutions avec son ami Malik. « Le train est confortable et en général ponctuel, mais il y a une correspondance à Lyon et le billet coûte quatre-vingt-dix euros. » « Le covoiturage est plus économique : trente-cinq euros, et le trajet est direct. » « En revanche, si le conducteur annule, tu n’as plus de solution le jour même », répond Malik. Inès réfléchit : l’avantage du covoiturage, c’est le prix ; l’inconvénient, c’est le risque. Comme elle ne peut pas arriver en retard au mariage, elle fait une réservation dans le train de 7 h 12. Finalement, elle paie plus cher, mais elle part tranquille.",
+      "use": "passage",
+      "lesson": "b1-02",
+      "kind": "synthesized",
+      "sha256": "6b2064b0c78898f2cdacaf7f1e15ca5580eceebc6f8c99364789a8ae463cb2ce",
+      "bytes": 274745,
+      "seconds": 45.63,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first take (seeds 0–7; for short prompts then seeds 0–3 of two more spellings) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "sentences": [
+          {
+            "text": "Samedi prochain, Inès doit aller à Marseille pour le mariage de sa cousine.",
+            "modelText": "Samedi prochain, Inès doit aller à Marseille pour le mariage de sa cousine.",
+            "seed": 0,
+            "attempts": [
+              {
+                "seed": 0,
+                "modelText": "Samedi prochain, Inès doit aller à Marseille pour le mariage de sa cousine.",
+                "heard": "Samedi prochain, Inès doit aller à Marseille pour le mariage de sa cousine.",
+                "werSpoken": 0,
+                "seconds": 3.81,
+                "plausibleLength": true
+              }
+            ]
+          },
+          {
+            "text": "Elle hésite entre le train et le covoiturage, alors elle compare les deux solutions avec son ami Malik.",
+            "modelText": "Elle hésite entre le train et le covoiturage, alors elle compare les deux solutions avec son ami Malik.",
+            "seed": 3,
+            "attempts": [
+              {
+                "seed": 0,
+                "modelText": "Elle hésite entre le train et le covoiturage, alors elle compare les deux solutions avec son ami Malik.",
+                "heard": "Elle hésite entre le train et le covoiturage, alors elle compare les deux solutions avec son ami Malik Poney.",
+                "werSpoken": 0.056,
+                "seconds": 5.61,
+                "plausibleLength": true
+              },
+              {
+                "seed": 1,
+                "modelText": "Elle hésite entre le train et le covoiturage, alors elle compare les deux solutions avec son ami Malik.",
+                "heard": "Elle hésite entre le train et le covoiturage, alors elle compare les deux solutions avec son ami Malik.net.",
+                "werSpoken": 0.056,
+                "seconds": 6.08,
+                "plausibleLength": true
+              },
+              {
+                "seed": 2,
+                "modelText": "Elle hésite entre le train et le covoiturage, alors elle compare les deux solutions avec son ami Malik.",
+                "heard": "Elle hésite entre le train et le covoiturage. Alors elle compare les deux solutions avec son ami, Malik Pente.",
+                "werSpoken": 0.056,
+                "seconds": 6.26,
+                "plausibleLength": true
+              },
+              {
+                "seed": 3,
+                "modelText": "Elle hésite entre le train et le covoiturage, alors elle compare les deux solutions avec son ami Malik.",
+                "heard": "Elle hésite entre le train et le covoiturage, alors elle compare les deux solutions avec son ami Malik.",
+                "werSpoken": 0,
+                "seconds": 6.22,
+                "plausibleLength": true
+              }
+            ]
+          },
+          {
+            "text": "« Le train est confortable et en général ponctuel, mais il y a une correspondance à Lyon et le billet coûte quatre-vingt-dix euros. »",
+            "modelText": "Le train est confortable et en général ponctuel, mais il y a une correspondance à Lyon et le billet coûte quatre-vingt-dix euros.",
+            "seed": 0,
+            "attempts": [
+              {
+                "seed": 0,
+                "modelText": "Le train est confortable et en général ponctuel, mais il y a une correspondance à Lyon et le billet coûte quatre-vingt-dix euros.",
+                "heard": "Le train est confortable et, en général, ponctuel, mais il y a une correspondance à Lyon et le billet coûte 90 euros.",
+                "werSpoken": 0,
+                "seconds": 7.24,
+                "plausibleLength": true
+              }
+            ]
+          },
+          {
+            "text": "« Le covoiturage est plus économique : trente-cinq euros, et le trajet est direct. »",
+            "modelText": "Le covoiturage est plus économique : trente-cinq euros, et le trajet est direct.",
+            "seed": 1,
+            "attempts": [
+              {
+                "seed": 0,
+                "modelText": "Le covoiturage est plus économique : trente-cinq euros, et le trajet est direct.",
+                "heard": "Le covoitur âgé est plus économique, 35 euros, et le trajet est direct.",
+                "werSpoken": 0.154,
+                "seconds": 5.33,
+                "plausibleLength": true
+              },
+              {
+                "seed": 1,
+                "modelText": "Le covoiturage est plus économique : trente-cinq euros, et le trajet est direct.",
+                "heard": "Le covoiturage est plus économique, 35 euros et le trajet est direct.",
+                "werSpoken": 0,
+                "seconds": 4.68,
+                "plausibleLength": true
+              }
+            ]
+          },
+          {
+            "text": "« En revanche, si le conducteur annule, tu n’as plus de solution le jour même », répond Malik.",
+            "modelText": "En revanche, si le conducteur annule, tu n'as plus de solution le jour même, répond Malik.",
+            "seed": 0,
+            "attempts": [
+              {
+                "seed": 0,
+                "modelText": "En revanche, si le conducteur annule, tu n'as plus de solution le jour même, répond Malik.",
+                "heard": "En revanche, si le conducteur annule, tu n'as plus de solution le jour même, répond Malik.",
+                "werSpoken": 0,
+                "seconds": 5.47,
+                "plausibleLength": true
+              }
+            ]
+          },
+          {
+            "text": "Inès réfléchit : l’avantage du covoiturage, c’est le prix ; l’inconvénient, c’est le risque.",
+            "modelText": "Inès réfléchit : l'avantage du covoiturage, c'est le prix ; l'inconvénient, c'est le risque.",
+            "seed": 0,
+            "attempts": [
+              {
+                "seed": 0,
+                "modelText": "Inès réfléchit : l'avantage du covoiturage, c'est le prix ; l'inconvénient, c'est le risque.",
+                "heard": "Inès réfléchit. L'avantage du covoiturage, c'est le prix, l'inconvénient, c'est le risque.",
+                "werSpoken": 0,
+                "seconds": 5.8,
+                "plausibleLength": true
+              }
+            ]
+          },
+          {
+            "text": "Comme elle ne peut pas arriver en retard au mariage, elle fait une réservation dans le train de 7 h 12.",
+            "modelText": "Comme elle ne peut pas arriver en retard au mariage, elle fait une réservation dans le train de 7 h 12.",
+            "seed": 0,
+            "attempts": [
+              {
+                "seed": 0,
+                "modelText": "Comme elle ne peut pas arriver en retard au mariage, elle fait une réservation dans le train de 7 h 12.",
+                "heard": "Comme elle ne peut pas arriver en retard au mariage, elle fait une réservation dans le train de 7H12.",
+                "werSpoken": 0,
+                "seconds": 5.53,
+                "plausibleLength": true
+              }
+            ]
+          },
+          {
+            "text": "Finalement, elle paie plus cher, mais elle part tranquille.",
+            "modelText": "Finalement, elle paie plus cher, mais elle part tranquille.",
+            "seed": 0,
+            "attempts": [
+              {
+                "seed": 0,
+                "modelText": "Finalement, elle paie plus cher, mais elle part tranquille.",
+                "heard": "Finalement, elle paie plus cher, mais elle part tranquille.",
+                "werSpoken": 0,
+                "seconds": 3.24,
+                "plausibleLength": true
+              }
+            ]
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Samedi prochain, Inès doit aller à Marseille pour le mariage de sa cousine. Elle hésite entre le train et le covoiturage, alors elle compare les deux solutions avec son ami Malik. Le train est confortable et en général ponctuel. Mais il y a une correspondance à Lyon et le billet coûte 90 euros. Le covoiturage est plus économique, 35 euros, et le trajet est direct. En revanche, si le conducteur annule, tu n'as plus de solution le jour même, répond Malik. Inès réfléchit. L'avantage du covoiturage, c'est le prix, l'inconvénient, c'est le risque. Comme elle ne peut pas arriver en retard au mariage, elle fait une réservation dans le train de 7H12. Finalement, elle paie plus cher, mais elle part tranquille.",
+          "wer": 0.061,
+          "werNoAccents": 0.061
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-sc-key-points",
+      "file": "d3baa17269db1857.mp3",
+      "utterance": "Inès compare le train et le covoiturage. Le train est confortable et ponctuel, mais il est cher et il y a une correspondance. Le covoiturage est économique et direct ; en revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+      "use": "selfcheck",
+      "lesson": "b1-02",
+      "kind": "synthesized",
+      "sha256": "d3baa17269db1857d61ef874639349a75f877e54a1f052fa13b52712e22ff130",
+      "bytes": 115816,
+      "seconds": 19.13,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first take (seeds 0–7; for short prompts then seeds 0–3 of two more spellings) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 0,
+        "modelText": "Inès compare le train et le covoiturage. Le train est confortable et ponctuel, mais il est cher et il y a une correspondance. Le covoiturage est économique et direct ; en revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+        "attempts": [
+          {
+            "seed": 0,
+            "modelText": "Inès compare le train et le covoiturage. Le train est confortable et ponctuel, mais il est cher et il y a une correspondance. Le covoiturage est économique et direct ; en revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+            "heard": "Inès qu'on part le train et le covoiturage. Le train est confortable et ponctuel. Mais il est cher et il y a une correspondance. Le covoiturage est économique et direct. En revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+            "werSpoken": 0.065,
+            "seconds": 18.99,
+            "plausibleLength": true
+          },
+          {
+            "seed": 1,
+            "modelText": "Inès compare le train et le covoiturage. Le train est confortable et ponctuel, mais il est cher et il y a une correspondance. Le covoiturage est économique et direct ; en revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+            "heard": "Inesse qu'on part le train et le covoiturage, le train est confortable et ponctuel, mais il est cher et il y a une correspondance. Le covoiturage est économique et direct, en revanche, le conducteur peut annuler, finalement, elle réserve le train pour ne pas arriver en retard.",
+            "werSpoken": 0.087,
+            "seconds": 15.83,
+            "plausibleLength": true
+          },
+          {
+            "seed": 2,
+            "modelText": "Inès compare le train et le covoiturage. Le train est confortable et ponctuel, mais il est cher et il y a une correspondance. Le covoiturage est économique et direct ; en revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+            "heard": "Inès qu'on part le train et le covoiturage, le train est confortable et ponctuel, mais il est cher et il y a une correspondance. Le covoiturage est économique et direct, en revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+            "werSpoken": 0.065,
+            "seconds": 14.62,
+            "plausibleLength": true
+          },
+          {
+            "seed": 3,
+            "modelText": "Inès compare le train et le covoiturage. Le train est confortable et ponctuel, mais il est cher et il y a une correspondance. Le covoiturage est économique et direct ; en revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+            "heard": "Inesse qu'on part le train et le covoiturage. Le train est confortable et ponctuel, mais il est cher. Et il y a une correspondance. Le covoiturage est économique et direct. En revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+            "werSpoken": 0.087,
+            "seconds": 16.3,
+            "plausibleLength": true
+          },
+          {
+            "seed": 4,
+            "modelText": "Inès compare le train et le covoiturage. Le train est confortable et ponctuel, mais il est cher et il y a une correspondance. Le covoiturage est économique et direct ; en revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+            "heard": "Inesse qu'on part le train et le covoiturage. Le train est confortable et ponctuel, mais il est cher, et il y a une correspondance. Le covoiturage, économique et direct. En revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+            "werSpoken": 0.109,
+            "seconds": 15.04,
+            "plausibleLength": true
+          },
+          {
+            "seed": 5,
+            "modelText": "Inès compare le train et le covoiturage. Le train est confortable et ponctuel, mais il est cher et il y a une correspondance. Le covoiturage est économique et direct ; en revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+            "heard": "Inesse qu'on part le train et le covoiturage. Le train est confortable et ponctuel, mais il est cher et il y a une correspondance. Le covoiturage est économique et direct, en revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+            "werSpoken": 0.087,
+            "seconds": 15,
+            "plausibleLength": true
+          },
+          {
+            "seed": 6,
+            "modelText": "Inès compare le train et le covoiturage. Le train est confortable et ponctuel, mais il est cher et il y a une correspondance. Le covoiturage est économique et direct ; en revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+            "heard": "Inès qu'on part le train et le covoiturage. Le train est confortable et ponctuel, mais il est cher et il y a une correspondance. Le covoiturage est économique et direct. En revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+            "werSpoken": 0.065,
+            "seconds": 18.25,
+            "plausibleLength": true
+          },
+          {
+            "seed": 7,
+            "modelText": "Inès compare le train et le covoiturage. Le train est confortable et ponctuel, mais il est cher et il y a une correspondance. Le covoiturage est économique et direct ; en revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+            "heard": "Inesse qu'on parle de train et de covoiturage. Le train est confortable et ponctuel, mais il est cher et il y a une correspondance. Le covoiturage est économique et direct. En revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+            "werSpoken": 0.13,
+            "seconds": 14.11,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Inès compare le train et le covoiturage. Le train est confortable et ponctuel. Mais il est cher et il y a une correspondance. Le covoiturage est économique et direct. En revanche, le conducteur peut annuler. Finalement, elle réserve le train pour ne pas arriver en retard.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    },
+    {
+      "id": "b1-02-sc-explain-choice",
+      "file": "0abe75b0babf48d9.mp3",
+      "utterance": "Pour un événement important, je choisirais aussi le train. Le covoiturage est plus économique ; en revanche, on dépend d’une seule personne. Si le conducteur annule, on risque de manquer le mariage. C’est pourquoi je préfère payer un peu plus et partir tranquille.",
+      "use": "selfcheck",
+      "lesson": "b1-02",
+      "kind": "synthesized",
+      "sha256": "0abe75b0babf48d996976c2846c149d47fa7faa6e838575080f134e6d25c101d",
+      "bytes": 78043,
+      "seconds": 12.85,
+      "generated": {
+        "engine": "coqui-tts 0.28.0",
+        "model": "coqui/XTTS-v2@6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+        "modelSha256": "c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187",
+        "speaker": "Claribel Dervla",
+        "speakersSha256": "f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b",
+        "language": "fr",
+        "params": {
+          "temperature": 0.75,
+          "length_penalty": 1,
+          "repetition_penalty": 5,
+          "top_k": 50,
+          "top_p": 0.85,
+          "speed": 1
+        },
+        "selection": "per sentence, the first take (seeds 0–7; for short prompts then seeds 0–3 of two more spellings) whose machine transcript matched the sentence as speech (see heard_words) at a plausible length; otherwise the closest",
+        "recogniser": "faster-whisper small (int8)",
+        "laterCheck": "every kept sentence re-checked later with faster-whisper medium (int8): heard as the text, allowing for the spelling of names; no final click after a pause (see trim_tail), so the take was kept unchanged",
+        "seed": 6,
+        "modelText": "Pour un événement important, je choisirais aussi le train. Le covoiturage est plus économique ; en revanche, on dépend d'une seule personne. Si le conducteur annule, on risque de manquer le mariage. C'est pourquoi je préfère payer un peu plus et partir tranquille.",
+        "attempts": [
+          {
+            "seed": 0,
+            "modelText": "Pour un événement important, je choisirais aussi le train. Le covoiturage est plus économique ; en revanche, on dépend d'une seule personne. Si le conducteur annule, on risque de manquer le mariage. C'est pourquoi je préfère payer un peu plus et partir tranquille.",
+            "heard": "un événement important, je choisirai aussi le train. Le covoiturage est plus économique. En revanche, on dépend d'une seule personne. Si le conducteur annule, on risque de manquer le mariage. C'est pourquoi je préfère payer un peu plus et partir tranquille.",
+            "werSpoken": 0.045,
+            "seconds": 15.27,
+            "plausibleLength": true
+          },
+          {
+            "seed": 1,
+            "modelText": "Pour un événement important, je choisirais aussi le train. Le covoiturage est plus économique ; en revanche, on dépend d'une seule personne. Si le conducteur annule, on risque de manquer le mariage. C'est pourquoi je préfère payer un peu plus et partir tranquille.",
+            "heard": "Pour un événement important, je choisirai aussi le train. Le co-voiturage est plus économique, en revanche, on dépend d'une seule personne. Si le conducteur annule, on risque de manquer le mariage. C'est pourquoi je préfère payer un peu plus et partir tranquille, et partir tranquille.",
+            "werSpoken": 0.091,
+            "seconds": 15.73,
+            "plausibleLength": true
+          },
+          {
+            "seed": 2,
+            "modelText": "Pour un événement important, je choisirais aussi le train. Le covoiturage est plus économique ; en revanche, on dépend d'une seule personne. Si le conducteur annule, on risque de manquer le mariage. C'est pourquoi je préfère payer un peu plus et partir tranquille.",
+            "heard": "Pour un événement important, je choisirai aussi le train. Le covoiturage est plus économique. En revanche, on dépend d'une seule personne. Si le conducteur annule, on risque de manquer le mariage. C'est pourquoi je préfère payer un peu plus et partir tranquille.",
+            "werSpoken": 0.023,
+            "seconds": 14.67,
+            "plausibleLength": true
+          },
+          {
+            "seed": 3,
+            "modelText": "Pour un événement important, je choisirais aussi le train. Le covoiturage est plus économique ; en revanche, on dépend d'une seule personne. Si le conducteur annule, on risque de manquer le mariage. C'est pourquoi je préfère payer un peu plus et partir tranquille.",
+            "heard": "Pour un événement important, je choisirai aussi le train. Le covoiturage est plus économique, en revanche, on dépend d'une seule personne. Si le conducteur annule, on risque de manquer le mariage. C'est pourquoi je préfère payer un peu plus et partir tranquille.",
+            "werSpoken": 0.023,
+            "seconds": 17.41,
+            "plausibleLength": true
+          },
+          {
+            "seed": 4,
+            "modelText": "Pour un événement important, je choisirais aussi le train. Le covoiturage est plus économique ; en revanche, on dépend d'une seule personne. Si le conducteur annule, on risque de manquer le mariage. C'est pourquoi je préfère payer un peu plus et partir tranquille.",
+            "heard": "Pour un événement important, je choisirai aussi le train. Le covoiturage est plus économique, et en revanche, on dépend d'une seule personne. Si le conducteur annule, on risque de manquer le mariage ? C'est pourquoi je préfère payer un peu plus et partir tranquille.",
+            "werSpoken": 0.045,
+            "seconds": 12.53,
+            "plausibleLength": true
+          },
+          {
+            "seed": 5,
+            "modelText": "Pour un événement important, je choisirais aussi le train. Le covoiturage est plus économique ; en revanche, on dépend d'une seule personne. Si le conducteur annule, on risque de manquer le mariage. C'est pourquoi je préfère payer un peu plus et partir tranquille.",
+            "heard": "Pour un événement important, je choisirai aussi le train. Le covoiturage est plus économique, en revanche, on dépend d'une seule personne. Si le conducteur a nul, on risque de manquer le mariage. C'est pourquoi je préfère payer un peu plus et partir tranquille.",
+            "werSpoken": 0.068,
+            "seconds": 11.37,
+            "plausibleLength": true
+          },
+          {
+            "seed": 6,
+            "modelText": "Pour un événement important, je choisirais aussi le train. Le covoiturage est plus économique ; en revanche, on dépend d'une seule personne. Si le conducteur annule, on risque de manquer le mariage. C'est pourquoi je préfère payer un peu plus et partir tranquille.",
+            "heard": "Pour un événement important, je choisirais aussi le train. Le covoiturage est plus économique. En revanche, on dépend d'une seule personne. Si le conducteur annule, on risque de manquer le mariage. C'est pourquoi je préfère payer un peu plus et partir tranquille.",
+            "werSpoken": 0,
+            "seconds": 12.71,
+            "plausibleLength": true
+          }
+        ],
+        "notice": {
+          "copyright": "Synthesized speech made with Coqui XTTS-v2. Non-commercial use only, under the Coqui Public Model License 1.0.0.",
+          "comment": "Licence terms: https://huggingface.co/coqui/XTTS-v2/blob/6c2b0d75eae4b7047358e3b6bd9325f857d43f77/LICENSE.txt (the licence's original address, https://coqui.ai/cpml.txt, no longer resolves). Computer-generated speech, not a recording of a person."
+        }
+      },
+      "checks": {
+        "asr": {
+          "model": "faster-whisper medium",
+          "heard": "Pour un événement important, je choisirais aussi le train. Le covoiturage est plus économique, en revanche, on dépend d'une seule personne. Si le conducteur annule, on risque de manquer le mariage. C'est pourquoi je préfère payer un peu plus et partir tranquille.",
+          "wer": 0,
+          "werNoAccents": 0
+        },
+        "listening": "not yet reviewed"
+      }
+    }
+  ]
+}
