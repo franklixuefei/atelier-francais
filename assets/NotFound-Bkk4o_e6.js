@@ -1,1 +1,0 @@
-import{F as e,V as t,s as n}from"./common-BfWZH1qu.js";var r=e();function i(){let e=t();return(0,r.jsxs)(`div`,{className:`page`,children:[(0,r.jsx)(n,{title:e.notFound.title}),(0,r.jsx)(`p`,{children:e.notFound.body}),(0,r.jsx)(`p`,{children:(0,r.jsx)(`a`,{className:`btn btn-primary`,href:`#/`,children:e.notFound.home})})]})}export{i as default};
