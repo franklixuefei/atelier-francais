@@ -3,7 +3,7 @@
 <!-- lang: en -->
 # Course packs: guide for learners and creators
 
-A **course pack** is a data-only file of French lessons: words, a short text, verbs to practise and optional self-check prompts, plus one or more **learning paths** that put lessons in order. The app ships with packs built in, and you can import packs that someone shares with you. Packs never contain code, need no login or online store, and work without an internet connection once you have the file.
+A **course pack** is a data-only file of French lessons: words, a short text, verbs to practise and optional self-check prompts, plus one or more **learning paths** that put lessons in order. The app ships with packs built in, and you can import packs that someone shares with you. Packs never contain code and need no login or online store. An installed pack is kept in this browser with its clips, but the app itself has no offline mode: on its public website, it needs a connection to open and to load its screens.
 
 ## For learners
 
@@ -30,7 +30,7 @@ The preview lists each problem and where it is, for example `lessons[2].words[3]
 
 ### Audio
 
-Listen plays the pack’s own clip of that exact text when there is one, and says whether it is a recording or synthesized. If the pack has no clip for a text, the app uses its built-in clip of exactly the same French when it has one (for example a word such as *le café*). Otherwise you can choose **Use device voice** if your device has a French voice, or study the text without audio. The app never downloads audio from the internet: a pack’s clips are installed with it, and built-in clips come with the app.
+Listen plays the pack’s own clip of that exact text when there is one, and says whether it is a recording or synthesized. If the pack has no clip for a text, the app uses its built-in clip of exactly the same French when it has one (for example a word such as *le café*). Otherwise you can choose **Use device voice** if your device has a French voice, or study the text without audio. The app never fetches audio from other websites or speech services: a pack’s clips are installed with it, and built-in clips are files on the app’s own site, loaded when you choose Listen, with no setup.
 
 ## For creators
 
@@ -50,7 +50,7 @@ You don’t need to change the app’s code. A teacher, course creator or learne
 4. Write each lesson: original French words with meanings and examples, a short text, the verbs to practise, and optional self-check prompts with model answers. Mark French inside English or Chinese explanations with braces, like `{pourtant}`, so it is read as French.
 5. List the lessons in the order you want in a `path`. A path can also use lessons from another pack with `pack-id/lesson-id`, for example `original/a1-03`.
 6. Optional audio: see Audio below. Then package the pack (see Packaging).
-7. Check it: open **Lessons → Import pack**, choose your file, read the preview, install it, and try a lesson. Turn off Wi-Fi and try again: everything must work offline.
+7. Check it: open **Lessons → Import pack**, choose your file, read the preview, install it, and try a lesson, including its clips. Everything the lessons need must be in the pack: the app never loads a pack’s audio or text from another site.
 8. Share the pack file itself. Don’t share your browser data or progress.
 
 ### Pack fields
@@ -162,7 +162,7 @@ Each study day assigns one lesson from the learner’s daily path: the first wor
 
 ### IDs
 
-IDs use 2–48 lowercase letters (a–z), digits and hyphens, and start and end with a letter or digit, for example `market-01`. Keep the same IDs when you revise a pack: the app tracks learners’ places by lesson ID, and saved words by word ID.
+IDs use 2–48 lowercase letters (a–z), digits and hyphens, and start and end with a letter or digit, for example `market-01`. Keep the same IDs when you revise a pack: the app tracks learners’ places by lesson ID, and saved words by word ID. A new pack can’t use `guide`, `import`, `lesson`, `pack` or `path` as its ID: they name pages of the app’s Lessons section.
 
 ### Audio
 
@@ -174,13 +174,13 @@ Audio is optional. Include only material you have the right to share, and never 
 
 The `transcript` must be exactly the French shown: for a word, with its article (`le marché`, `l’eau`); for a text, every sentence in order. A clip whose transcript differs is not played there, and the import preview warns about it, so a corrected sentence never keeps old audio.
 
-You don’t need to record anything yourself. Where your pack has no clip for a text, the app uses its built-in clip of exactly the same French if it has one. To give every word, example, text and self-check answer a clip, run the audio tool on your finished pack before you share it. It uses the same sources as the app’s own lessons: a native recording from the Shtooka Project’s free word collection when one says exactly the same words, otherwise a synthesized clip made on your computer with Coqui XTTS-v2 and its built-in French voice. Your text is not sent anywhere. Synthesized clips are licensed for **non-commercial use only** under the Coqui Public Model License 1.0.0, and anyone you share them with must get its terms, so the tool only runs with `--agree-cpml` and puts the terms in the `.zip`.
+You don’t need to record anything yourself. Where your pack has no clip for a text, the app uses its built-in clip of exactly the same French if it has one. The app’s source code, which isn’t public, includes an audio tool, `scripts/audio/fill_pack.py`, that gives every word, example, text and self-check answer a clip. If you have that source, run it on your finished pack before you share it. It uses the same sources as the app’s own lessons: a native recording from the Shtooka Project’s free word collection when one says exactly the same words, otherwise a synthesized clip made on your computer with Coqui XTTS-v2 and its built-in French voice. Your text is not sent anywhere. Synthesized clips are licensed for **non-commercial use only** under the Coqui Public Model License 1.0.0, and anyone you share them with must get its terms, so the tool only runs with `--agree-cpml` and puts the terms in the `.zip`.
 
 ```
 python scripts/audio/fill_pack.py my-pack.json --agree-cpml
 ```
 
-It writes `my-pack-with-audio.zip` with the clips, their `media` entries and an `AUDIO-CREDITS.txt` file, plus `COQUI-CPML-1.0.0.txt` with the licence terms when it adds synthesized clips; your own file is unchanged. Setup and options are at the top of `scripts/audio/fill_pack.py` in the app’s source code. Listen to the result before you share it. [example-pack-with-audio.zip](example-pack-with-audio.zip) is the example pack after running the tool.
+It writes `my-pack-with-audio.zip` with the clips, their `media` entries and an `AUDIO-CREDITS.txt` file, plus `COQUI-CPML-1.0.0.txt` with the licence terms when it adds synthesized clips; your own file is unchanged. Its setup and options are at the top of that file. Listen to the result before you share it. [example-pack-with-audio.zip](example-pack-with-audio.zip) is the example pack after running the tool.
 
 Supported files: MP3, M4A/AAC, OGG/Opus, WAV and WebM audio, up to 5 MB each and 20 MB in total.
 
@@ -237,6 +237,7 @@ To share a changed pack, keep its `id`, keep the IDs of unchanged items, and rai
 | Unsafe file path / Files of this type aren’t allowed | Use plain names; include only pack.json, audio and notes |
 | The .zip has no pack.json | Put `pack.json` at the top of the folder you compress |
 | … belongs to a pack built into the app | Choose your own pack ID |
+| … is the name of a page in the app’s Lessons section | Choose a pack ID other than `guide`, `import`, `lesson`, `pack` or `path` |
 | … older than the installed revision | Share the newer revision |
 | … already installed with different content | Raise `revision` |
 | … removes the lesson …, which the path … uses | Keep that lesson in the revision |
@@ -253,7 +254,7 @@ Unknown fields are ignored and listed as notes, so a typo in an optional field i
 <!-- lang: zh -->
 # 学习包：使用与制作指南
 
-**学习包**是只包含数据的法语课程文件：单词、短文、要练习的动词和可选的自我检查题，以及一条或多条把课程排好顺序的**学习路径**。应用自带内置学习包，你也可以导入别人分享的学习包。学习包不包含任何代码；有了文件之后，不需要登录、在线商店或网络连接。
+**学习包**是只包含数据的法语课程文件：单词、短文、要练习的动词和可选的自我检查题，以及一条或多条把课程排好顺序的**学习路径**。应用自带内置学习包，你也可以导入别人分享的学习包。学习包不包含任何代码，也不需要登录或在线商店。安装后的学习包连同音频保存在这个浏览器中，但应用本身没有离线模式：在公开网站上，打开应用和加载各个页面都需要网络连接。
 
 ## 学习者
 
@@ -280,7 +281,7 @@ B1 入门是两课原创试点：练习找出对话要点，并用连贯的法�
 
 ### 音频
 
-学习包自带该段文字的音频时，“听发音”会播放它，并说明是录音还是合成语音。如果学习包没有某段文字的音频，而应用的内置音频中有完全相同的法语（例如单词 *le café*），就会使用内置音频。否则，如果设备有法语语音，你可以选择“使用设备语音”，或者不听音频直接学习文字。应用从不从互联网下载音频：学习包的音频随学习包一起安装，内置音频随应用提供。
+学习包自带该段文字的音频时，“听发音”会播放它，并说明是录音还是合成语音。如果学习包没有某段文字的音频，而应用的内置音频中有完全相同的法语（例如单词 *le café*），就会使用内置音频。否则，如果设备有法语语音，你可以选择“使用设备语音”，或者不听音频直接学习文字。应用从不从其他网站或语音服务获取音频：学习包的音频随学习包一起安装；内置音频是应用自身网站上的文件，选择“听发音”时才加载，无需任何设置。
 
 ## 制作者
 
@@ -300,7 +301,7 @@ B1 入门是两课原创试点：练习找出对话要点，并用连贯的法�
 4. 编写每一课：原创的法语单词（含释义和例句）、一篇短文、要练习的动词，以及可选的自我检查题和参考答案。在中英文说明中出现的法语用花括号标出，例如 `{pourtant}`，这样会按法语朗读。
 5. 在 `paths` 中按你希望的顺序列出课程。路径也可以用 `pack-id/lesson-id` 引用其他学习包的课程，例如 `original/a1-03`。
 6. 可选音频：见下文“音频”。然后打包（见“打包”）。
-7. 检查：打开**课程 → 导入学习包**，选择文件，查看预览，安装后试学一课。关闭 Wi-Fi 再试一次：所有功能都必须能离线使用。
+7. 检查：打开**课程 → 导入学习包**，选择文件，查看预览，安装后试学一课，包括播放音频。课程需要的一切都必须在学习包里：应用从不从其他网站加载学习包的音频或文字。
 8. 分享学习包文件本身。不要分享浏览器数据或学习进度。
 
 ### 学习包字段
@@ -412,7 +413,7 @@ B1 入门是两课原创试点：练习找出对话要点，并用连贯的法�
 
 ### ID
 
-ID 由 2–48 个小写字母（a–z）、数字和连字符组成，以字母或数字开头和结尾，例如 `market-01`。修订学习包时请保留原来的 ID：应用按课程 ID 记录学习者在路径中的位置，按单词 ID 记录收藏。
+ID 由 2–48 个小写字母（a–z）、数字和连字符组成，以字母或数字开头和结尾，例如 `market-01`。修订学习包时请保留原来的 ID：应用按课程 ID 记录学习者在路径中的位置，按单词 ID 记录收藏。新学习包不能使用 `guide`、`import`、`lesson`、`pack` 或 `path` 作为 ID：它们是应用“课程”部分的页面名称。
 
 ### 音频
 
@@ -424,13 +425,13 @@ ID 由 2–48 个小写字母（a–z）、数字和连字符组成，以字母�
 
 `transcript` 必须与显示的法语完全一致：单词要带冠词（`le marché`、`l’eau`）；课文要按顺序包含每一句。转写不一致的音频不会在那里播放，导入预览也会提示，这样改过的句子不会继续配旧音频。
 
-你不需要自己录音。学习包没有某段文字的音频时，如果应用的内置音频中有完全相同的法语，就会使用内置音频。要让每个单词、例句、课文和自测答案都有音频，请在分享前对完成的学习包运行音频工具。它使用与应用内置课程相同的来源：如果 Shtooka 项目的免费单词库中有完全相同的词语，就用母语者录音；否则在你的电脑上用 Coqui XTTS-v2 及其内置法语声音生成合成音频。你的文字不会被发送到任何地方。合成音频依据 Coqui 公共模型许可 1.0.0 **仅限非商业用途**，与他人分享时必须附上许可条款，所以该工具需要加上 `--agree-cpml` 才会运行，并会把条款放进 `.zip`。
+你不需要自己录音。学习包没有某段文字的音频时，如果应用的内置音频中有完全相同的法语，就会使用内置音频。应用的源代码不公开，其中有一个音频工具 `scripts/audio/fill_pack.py`，可以让每个单词、例句、课文和自测答案都有音频。如果你有这份源代码，请在分享前对完成的学习包运行它。它使用与应用内置课程相同的来源：如果 Shtooka 项目的免费单词库中有完全相同的词语，就用母语者录音；否则在你的电脑上用 Coqui XTTS-v2 及其内置法语声音生成合成音频。你的文字不会被发送到任何地方。合成音频依据 Coqui 公共模型许可 1.0.0 **仅限非商业用途**，与他人分享时必须附上许可条款，所以该工具需要加上 `--agree-cpml` 才会运行，并会把条款放进 `.zip`。
 
 ```
 python scripts/audio/fill_pack.py my-pack.json --agree-cpml
 ```
 
-它会生成 `my-pack-with-audio.zip`，包含音频、对应的 `media` 条目和 `AUDIO-CREDITS.txt` 署名文件；添加了合成音频时还会包含许可条款 `COQUI-CPML-1.0.0.txt`。你的原文件保持不变。安装和选项见应用源代码中 `scripts/audio/fill_pack.py` 的开头。分享前请先听一遍。[example-pack-with-audio.zip](example-pack-with-audio.zip) 是示例学习包运行该工具后的结果。
+它会生成 `my-pack-with-audio.zip`，包含音频、对应的 `media` 条目和 `AUDIO-CREDITS.txt` 署名文件；添加了合成音频时还会包含许可条款 `COQUI-CPML-1.0.0.txt`。你的原文件保持不变。安装和选项见该文件的开头。分享前请先听一遍。[example-pack-with-audio.zip](example-pack-with-audio.zip) 是示例学习包运行该工具后的结果。
 
 支持的文件：MP3、M4A/AAC、OGG/Opus、WAV 和 WebM 音频，每个最大 5 MB，合计最大 20 MB。
 
@@ -487,6 +488,7 @@ python scripts/audio/fill_pack.py my-pack.json --agree-cpml
 | 不安全的文件路径 / 不允许这种类型的文件 | 使用普通文件名；只放 pack.json、音频和说明 |
 | .zip 中没有 pack.json | 把 `pack.json` 放在要压缩的文件夹最上层 |
 | ……属于应用内置的学习包 | 使用你自己的学习包 ID |
+| ……是应用“课程”部分中某个页面的名称 | 换一个 ID，不要用 `guide`、`import`、`lesson`、`pack` 或 `path` |
 | ……比已安装的……版旧 | 分享更新的版本 |
 | ……内容与此文件不同 | 提高 `revision` |
 | 这一版删除了课程……，而……路径用到了它 | 在新版本中保留这一课 |

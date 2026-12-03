@@ -1,1 +1,0 @@
-import{P as e}from"./common-BnAM6U9n.js";var t=e();function n({text:e}){return e.split(/\{([^}]+)\}/).map((e,n)=>n%2?(0,t.jsx)(`span`,{lang:`fr`,className:`fr-inline`,children:e},n):e)}export{n as t};
