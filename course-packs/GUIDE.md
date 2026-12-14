@@ -5,6 +5,8 @@
 
 A **course pack** is a data-only file of French lessons: words, a short text, verbs to practise and optional self-check prompts, plus one or more **learning paths** that put lessons in order. The app ships with packs built in, and you can import packs that someone shares with you. Packs never contain code and need no login or online store. An installed pack is kept in this browser with its clips, but the app itself has no offline mode: on its public website, it needs a connection to open and to load its screens.
 
+**For the native app:** Use the separate [native authoring guide](https://github.com/franklixuefei/atelier-francais-native/blob/main/course-packs/README.md) and [v1 schema](https://github.com/franklixuefei/atelier-francais-native/blob/main/course-packs/course-pack-v1.schema.json). Native v1 packs are text-only JSON and must include lessons; don’t assume a browser pack imports unchanged. In `lessons[].text`, authors supply each sentence in French (`fr`), English (`en`), and Simplified Chinese (`zh`). `paths[].lessons` lists lesson IDs in study order. Daily Reading is not a pack or path field: the native app builds it on device from scene templates for the level and eligible words. If the translation catalog doesn’t cover the passage or references in an older saved reading don’t match, the French remains readable without a translation toggle.
+
 ## For learners
 
 ### Use the built-in B1 Starter
@@ -255,6 +257,8 @@ Unknown fields are ignored and listed as notes, so a typo in an optional field i
 # 学习包：使用与制作指南
 
 **学习包**是只包含数据的法语课程文件：单词、短文、要练习的动词和可选的自我检查题，以及一条或多条把课程排好顺序的**学习路径**。应用自带内置学习包，你也可以导入别人分享的学习包。学习包不包含任何代码，也不需要登录或在线商店。安装后的学习包连同音频保存在这个浏览器中，但应用本身没有离线模式：在公开网站上，打开应用和加载各个页面都需要网络连接。
+
+**原生应用：**请参阅单独的[原生学习包制作指南](https://github.com/franklixuefei/atelier-francais-native/blob/main/course-packs/README.md)和 [v1 格式定义](https://github.com/franklixuefei/atelier-francais-native/blob/main/course-packs/course-pack-v1.schema.json)。原生 v1 学习包是纯文本 JSON，必须包含课程；不要假定浏览器学习包可以直接导入。在 `lessons[].text` 中，作者为每个句子提供法语原文（`fr`）、英文译文（`en`）和简体中文译文（`zh`）。`paths[].lessons` 按学习顺序列出课程 ID。每日阅读不是学习包或路径中的字段：原生应用根据级别和符合条件的词汇，使用场景模板在设备上生成文章。如果翻译目录不支持该篇文章，或以前保存的阅读中的引用无法匹配，仍可阅读法语原文，但不会显示翻译开关。
 
 ## 学习者
 
