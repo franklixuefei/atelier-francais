@@ -48,10 +48,26 @@
 
     <section lang="en" aria-labelledby="english">
       <h2 id="english">English</h2>
-      <p><strong>Effective date:</strong> <time datetime="2026-12-08">December 8, 2026</time></p>
-      <p>This policy covers the account-free App Store version of Atelier français (v1).</p>
+      <p><strong>Effective date:</strong> <time datetime="2026-12-16">December 16, 2026</time></p>
+      <p>This policy explains how Atelier français handles information when you study as a guest or choose to sync with iCloud. The sync sections apply to Direct Mac 1.0.0 (2) and the internal TestFlight 1.0 (2) builds for iPhone, iPad, and Mac. The TestFlight builds are not public App Store releases.</p>
 
-      <h3>Studying without an account</h3>
+      <h3>Studying offline</h3>
+      <p>You can study included courses offline as a guest, without an Atelier account or iCloud. Guest progress and preferences stay on your device and do not move into your iCloud study profile. These builds do not include pronunciation recordings. Device Voice uses a French voice installed on your device, works offline once the voice is installed, and does not need a microphone. Your voice selection stays on this device.</p>
+
+      <h3>What happens before you turn on iCloud sync</h3>
+      <p>Sync uses the iCloud account already set up on your device. There is no Atelier login, separate Sign in with Apple, or Atelier-operated sync server. Sync is off on first launch and after you fully quit and reopen the app. Even while sync is off, Atelier checks whether iCloud is available. If available, Apple provides an account identifier specific to Atelier’s iCloud storage, not your name or email address. Atelier uses it to identify the private record to look for. Opening Atelier or returning to it while sync is off does not by itself read your study record.</p>
+      <p>When you choose <strong>Set Up iCloud Sync</strong> or <strong>Review iCloud record removal</strong>, Atelier can read the existing record and the study data it contains, even while sync is off. The check does not merge data, turn on sync, or upload local work. If no record exists, <strong>Prepare Record</strong> creates a blank one in your private iCloud database, managed by Apple. <strong>Start Sync</strong> is a separate choice; cancelling leaves the blank record in iCloud.</p>
+
+      <h3>What sync can store in iCloud</h3>
+      <p>With sync on, Atelier can store selected settings (language, theme, goals, eligible learning paths, and playback speed) and activity from supported built-in lessons in your private iCloud database. That activity can include dated vocabulary history, lesson and exercise references, checked verb results (whether an answer was correct), lesson-text reading marks, and eligible Today and next-day study choices. Typed answers, drafts, notes, generated personal reading and its progress, and imported course packs and their progress are not synced.</p>
+      <p>Synced bookmarks contain a built-in word ID, a fingerprint to match the entry, and the save or unsave action, not the word text or definition. The record contains format and profile version information. Changes can carry a time value, a counter, and a random ID generated for this installation, not an Apple hardware or advertising ID. Earlier local changes, including work done while waiting to rejoin, do not upload automatically. If you choose to share eligible earlier work, the record keeps a confirmation code alongside the study data, only for the latest share. A new share replaces it; resetting synced progress or removing synced data clears it.</p>
+
+      <h3>Turning off sync, resetting, and removing data from iCloud</h3>
+      <p>Turning sync off stops syncing on this device without erasing anything; a write already sent to iCloud can still finish. A local reset does not change iCloud. A synced reset starts new progress for the iCloud profile but keeps synced preferences and saved words. The record can keep a reset confirmation without study activity so other devices can recognize the reset.</p>
+      <p>Removing synced data clears learning data, synced preferences, bookmarks, and any reset confirmation from the iCloud record you reviewed. After preparation or removal, the record contains only a format number, a random version marker, and Apple’s CloudKit metadata, such as the record name and timestamps. It contains no study data at that point, but can show prior use of Atelier’s iCloud features and when the record changed. Setting up sync again can add new data; confirmation of an earlier removal does not show what the record holds now. Removal does not delete your Apple Account or erase local copies or backups, including on other devices. See <a href="https://franklixuefei.github.io/atelier-francais/support/">Support</a> for the controls.</p>
+
+      <h3>Earlier account-free App Store build: 1.0 (1)</h3>
+      <p><strong>Effective date:</strong> <time datetime="2026-12-08">December 8, 2026</time></p>
       <p>Atelier v1 does not create an app account. Your study progress and preferences are stored on the device where you study; Atelier does not sync them across devices. You can use included courses offline on iPhone, iPad, and Mac. For pronunciation, Atelier uses included word recordings and French voices installed on your device.</p>
 
       <h3>Importing courses from your device</h3>
@@ -59,6 +75,9 @@
 
       <h3>Browsing and downloading public courses from GitHub</h3>
       <p>If you open or refresh <strong>Download from GitHub</strong>, Atelier requests its public course list from GitHub. If you select an available pack, Atelier requests that file. You do not need a GitHub account. These requests do not include your study progress, lesson answers, or imported files. GitHub receives ordinary connection details such as your IP address and the resource requested. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+
+      <h3>Optional external links</h3>
+      <p>If you choose to look up a term in the external dictionary, your browser sends the term to that site in the link. The dictionary, other external sites, and GitHub Pages (which hosts this policy and Support) receive ordinary browser connection details such as your IP address. Those services handle information under their own policies.</p>
 
       <h3>Resetting progress and exporting backups</h3>
       <p><strong>Reset study progress</strong> starts a new active study history. It does not erase all local data. Earlier progress may stay stored on your device and may still be included when you choose <strong>Export study backup</strong>.</p>
@@ -71,10 +90,26 @@
 
     <section lang="zh-Hans" aria-labelledby="simplified-chinese">
       <h2 id="simplified-chinese">隐私政策</h2>
-      <p><strong>生效日期：</strong><time datetime="2026-12-08">2026年12月8日</time></p>
-      <p>本政策适用于面向 App Store 的 Atelier français v1（无需账户）。</p>
+      <p><strong>生效日期：</strong><time datetime="2026-12-16">2026年12月16日</time></p>
+      <p>本政策说明你以访客身份学习或选择使用 iCloud 同步时，Atelier français 如何处理信息。同步部分适用于 Mac 直接下载版 1.0.0 (2)，以及 iPhone、iPad 和 Mac 的 TestFlight 内部测试版 1.0 (2)。这些 TestFlight 版本尚未在 App Store 公开发布。</p>
 
-      <h3>无需账户即可学习</h3>
+      <h3>离线学习</h3>
+      <p>无需 Atelier 账户或 iCloud，即可作为访客离线学习内置课程。访客的学习进度和偏好设置保存在本机，不会转入 iCloud 学习档案。这些版本不附带发音录音。设备语音使用本机已安装的法语语音；安装语音后可离线播放，无需麦克风。所选语音仅保存在本机。</p>
+
+      <h3>开启 iCloud 同步之前</h3>
+      <p>同步使用设备上已设置的 iCloud 账户。无需登录 Atelier，也无需单独使用「通过 Apple 登录」。Atelier 不运营同步服务器。首次打开应用以及彻底退出后重新打开时，同步处于关闭状态。即使同步关闭，Atelier 也会检查 iCloud 是否可用。如果可用，Apple 会提供一个仅用于 Atelier 的 iCloud 存储空间的账户标识符，而不是你的姓名或邮箱地址。Atelier 用它确定要查找哪条私有记录。同步关闭时，仅打开应用或返回应用不会读取学习记录。</p>
+      <p>选择<strong>设置 iCloud 同步</strong>或<strong>查看 iCloud 记录删除选项</strong>时，即使同步关闭，Atelier 也可以读取已有记录及其中的学习数据。检查不会合并数据、开启同步或上传本机学习记录。如果没有记录，<strong>准备记录</strong>会在你由 Apple 管理的私有 iCloud 数据库中创建一条空白记录。<strong>开始同步</strong>需要另行确认；取消后，空白记录仍保留在 iCloud 中。</p>
+
+      <h3>同步时可以在 iCloud 中存储哪些信息</h3>
+      <p>开启同步后，Atelier 可以在你的私有 iCloud 数据库中存储部分设置（语言、主题、学习目标、符合条件的学习路径和播放速度）和所支持的内置课程的学习记录。学习记录可包括带日期的词汇学习记录、课程和练习的引用、已检查的动词练习结果（答案是否正确）、课程文本的已读标记，以及符合条件的今日和次日学习选择。你输入的答案、草稿、笔记、生成的个性化阅读内容及其进度，以及导入的课程包及其进度均不会同步。</p>
+      <p>同步的收藏记录包含内置词条的标识符、用于核对词条的校验指纹，以及收藏或取消收藏的操作，不包含词条原文或释义。记录包含格式和档案版本信息。更改可能附带时间信息、计数值和为本次安装随机生成的标识符，而非 Apple 的硬件或广告标识符。较早的本机更改不会自动上传，包括等待重新加入确认时做出的更改。如果你选择分享符合条件的较早记录，iCloud 会随学习数据保存一条确认码，仅对应最近一次分享。再次分享会替换确认码；重置同步进度或移除同步数据会清除它。</p>
+
+      <h3>关闭同步、重置进度和从 iCloud 移除数据</h3>
+      <p>关闭同步会停止此设备的同步，不会清除数据；已发送到 iCloud 的写入仍可能完成。本机重置不会更改 iCloud 中的数据。重置同步进度会为 iCloud 档案重新开始记录进度，但会保留已同步的偏好设置和收藏词汇。记录中可以保留不含学习活动的重置确认信息，供其他设备识别此次重置。</p>
+      <p>移除同步数据会从你查看过的 iCloud 记录中清除学习数据、已同步的偏好设置、收藏记录和重置确认信息。准备记录或移除数据后，记录只包含格式编号、随机版本标记，以及 Apple 的 CloudKit 元数据（例如记录名称和时间戳）。此时记录不含学习数据，但可能显示你曾使用过 Atelier 的 iCloud 功能，以及记录何时更改。重新设置同步可能写入新数据；确认此前的移除成功，并不表示记录目前仍为空。移除数据不会删除你的 Apple 账户，也不会清除本机或其他设备上的本地副本或备份。有关操作，请参阅<a href="https://franklixuefei.github.io/atelier-francais/support/">使用帮助</a>。</p>
+
+      <h3>较早的 App Store 版本 1.0 (1)（无需账户）</h3>
+      <p><strong>生效日期：</strong><time datetime="2026-12-08">2026年12月8日</time></p>
       <p>Atelier v1 不会创建应用账户。学习进度和偏好设置保存在你使用的设备上，Atelier 不会将它们同步到其他设备。你可以在 iPhone、iPad 和 Mac 上离线学习内置课程。发音功能使用内置单词录音及设备上已安装的法语语音。</p>
 
       <h3>从设备导入课程</h3>
@@ -82,6 +117,9 @@
 
       <h3>从 GitHub 浏览和下载公开课程</h3>
       <p>当你打开或刷新<strong>从 GitHub 下载</strong>页面时，Atelier 会向 GitHub 请求公开课程列表；当你选择可用的课程包时，Atelier 会请求相应文件。你无需 GitHub 账户。这些请求不会包含你的学习进度、练习答案或导入的文件。GitHub 会收到 IP 地址、所请求的资源等常规连接信息。参见 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明（英文）</a>。</p>
+
+      <h3>可选的外部链接</h3>
+      <p>如果你选择在外部词典中查询，浏览器会通过链接将查询词发送给词典网站。词典、其他外部网站和托管本政策及使用帮助的 GitHub Pages 会收到 IP 地址等常规浏览器连接信息。这些服务按各自的政策处理信息。</p>
 
       <h3>重置进度和导出备份</h3>
       <p><strong>重置学习进度</strong>后，应用会开始记录新的学习历史，但不会删除所有本地数据。此前的学习进度可能仍保存在设备上，选择<strong>导出学习备份</strong>时也可能包含这些进度。</p>
