@@ -49,10 +49,13 @@
 
     <section lang="en" aria-labelledby="english">
       <h2 id="english">English</h2>
-      <p>This guide is for the account-free App Store version of Atelier français (v1).</p>
+      <p>Use the instructions for your version of Atelier français. This guide covers Direct Mac 1.0.0 (2), the internal TestFlight 1.0 (2) builds for iPhone, iPad, and Mac, and the earlier build listed below. The TestFlight builds are not public App Store releases.</p>
+
+      <h3>Install the Direct Mac edition</h3>
+      <p>Direct Mac requires macOS 14 or later and runs on Intel and Apple silicon. If the disk image for your version is published, get the signed, notarized <code>.dmg</code> only from the project’s official <a href="https://github.com/franklixuefei/atelier-francais-native/releases">GitHub Releases</a> page. Open it, drag <strong>AtelierFrancais-Direct.app</strong> to <strong>Applications</strong>, eject the disk image, and open the app from Applications. If macOS blocks it, stop and contact Support. Do not turn off or bypass Gatekeeper.</p>
 
       <h3>Get started</h3>
-      <p>Atelier v1 has no app account. You can study the included courses offline. Study progress and preferences stay on the device where you study.</p>
+      <p>You can study the included courses offline as a guest. You do not need an Atelier account or iCloud. Guest progress and preferences stay on the device where you study, separate from any iCloud study profile.</p>
       <p>Open <strong>Today</strong> to find your next activity. To see the Quick Guide again, open <strong>Settings → Help → How to use Atelier</strong>. On Mac and wide iPad, look under <strong>App → Settings</strong> in the sidebar. On Mac, you can also press <kbd>⌘,</kbd>.</p>
 
       <h3>Add a course pack from Files</h3>
@@ -60,21 +63,40 @@
 
       <h3>Browse public course packs on GitHub</h3>
       <p>In <strong>Library → Browse Courses</strong>, choose <strong>Download from GitHub</strong> to browse public packs. This optional step uses an internet connection, but does not require a GitHub account. Preview a pack and choose <strong>Install pack</strong> to add it to this device. If GitHub is unavailable, you can still use included courses and import a file from your device.</p>
+      <p>External dictionary lookup is optional and opens the dictionary website in your browser. It sends the term you chose to look up.</p>
 
-      <h3>Change how French sounds</h3>
+      <h3>Use Device Voice</h3>
+      <p>Direct Mac 1.0.0 (2) and TestFlight 1.0 (2) use Device Voice only; they do not include pronunciation recordings. To choose an installed voice, open <strong>Settings → Native French pronunciation</strong>. If no suitable voice is installed, you can study without audio or use <strong>French Voice Settings</strong> to find the download steps. Then return to Atelier and choose <strong>Refresh installed voices</strong>.</p>
+      <p>The speed control is dimmed and unavailable in both the study toolbar and Settings while Device Voice is queued or speaking. Stop playback or let it finish, change the speed, then listen or replay. The new speed applies to the next playback; timing varies by voice.</p>
+
+      <h3>Set up optional iCloud sync</h3>
+      <p>In Direct Mac 1.0.0 (2) and TestFlight 1.0 (2), Atelier uses the iCloud account already set up on your device. Sync is off on first launch and when you reopen after fully quitting, until you enable it again on that device. Atelier checks iCloud account availability at startup. <strong>Set Up iCloud Sync</strong> and <strong>Review iCloud record removal</strong> can read the existing private record before sync is on. The check does not merge data, turn on sync, or upload local work. See the <a href="https://franklixuefei.github.io/atelier-francais/privacy/">Privacy Policy</a> for what can sync.</p>
+      <p>In Settings, choose <strong>Set Up iCloud Sync</strong>. If no record exists, choose <strong>Prepare Record</strong>, then separately choose <strong>Start Sync</strong> to start a new iCloud study profile. If you cancel instead, sync stays off and the prepared blank record remains. If an existing profile is found, choose <strong>Join</strong> to sync with it or <strong>Cancel</strong> to leave sync off.</p>
+      <p>When you rejoin the same profile and its progress has not been reset, new eligible changes can sync. Earlier changes, including work you did while waiting to join, stay on this device unless you choose to share eligible work. Guest study and imported pack progress stay separate. Use <strong>Review earlier work to share</strong> in Settings to select eligible changes, review them, and confirm. If sharing is interrupted, <strong>Check previous Share</strong>, when available, checks for confirmation without sending it again.</p>
+      <p>When sync is on, Atelier tries to send eligible changes and check for updates when you return to the app. It does not promise background delivery. If an update has not appeared, choose <strong>Sync now</strong> in Settings.</p>
+
+      <h3>Turn off sync, reset progress, or remove iCloud data</h3>
+      <p>Turn off <strong>Sync with iCloud</strong> to stop syncing on this device without erasing anything. A write already sent can still finish. While sync is off, <strong>Reset study progress on this device</strong> resets only local progress. With sync on, use <strong>Review synced progress reset → Reset synced progress</strong> to reset progress in the iCloud profile. Both resets keep saved words and preferences. If iCloud progress was reset elsewhere, choose <strong>Continue from reset</strong> or <strong>Stay offline</strong> when prompted. Continuing does not upload earlier work.</p>
+      <p>To clear the iCloud record’s learning data, synced preferences, and bookmarks, choose <strong>Review iCloud record removal → Remove learning data from iCloud</strong>. You can do this even while sync is off. Confirming turns off sync on this device. Removal leaves a minimal version record in iCloud; it does not delete your Apple Account or remotely erase device copies or backups. If Atelier cannot confirm an interrupted action, do not assume it succeeded. Confirmation of an earlier removal does not show what is in the record now.</p>
+
+      <h3>Earlier account-free App Store build: 1.0 (1)</h3>
+      <p>Atelier v1 has no app account. You can study the included courses offline. Study progress and preferences stay on the device where you study and do not sync.</p>
       <p>Open <strong>Settings → Native French pronunciation</strong> to select an installed French voice. The automatic France option prefers Thomas when available. Voice installation is managed by your device, and a word may use its bundled human recording instead of the selected voice. Bundled human recordings change speed while playing. Device voices use the new setting the next time you listen or replay; timing varies by voice.</p>
 
       <h3>Export a backup or get help</h3>
-      <p>In <strong>Settings → Your data</strong>, choose <strong>Export study backup</strong>. Atelier can export a copy of your study data, but cannot restore from that copy.</p>
+      <p>In <strong>Settings → Your data</strong>, choose <strong>Export this profile’s study backup</strong> (or <strong>Export study backup</strong> on the earlier build). Atelier can export a copy of your study data, but cannot restore from that copy.</p>
       <p><strong>Support email:</strong> <a href="mailto:frankvsense@gmail.com">frankvsense@gmail.com</a>. Tell us your device model, OS version, Atelier version, and what you expected to happen. Do not send passwords, verification codes, or your full study backup.</p>
     </section>
 
     <section lang="zh-Hans" aria-labelledby="simplified-chinese">
       <h2 id="simplified-chinese">使用帮助</h2>
-      <p>本指南适用于面向 App Store 的 Atelier français v1（无需账户）。</p>
+      <p>请按你使用的 Atelier français 版本查看说明。本指南适用于 Mac 直接下载版 1.0.0 (2)、iPhone、iPad 和 Mac 的 TestFlight 内部测试版 1.0 (2)，以及下文列出的较早版本。这些 TestFlight 版本尚未在 App Store 公开发布。</p>
+
+      <h3>安装 Mac 直接下载版</h3>
+      <p>Mac 直接下载版需要 macOS 14 或更高版本，支持 Intel 和 Apple 芯片。如果你的版本已发布磁盘映像，请仅从项目官方的 <a href="https://github.com/franklixuefei/atelier-francais-native/releases">GitHub Releases 页面</a>下载已签名并经 Apple 公证的 <code>.dmg</code>。打开映像，将 <strong>AtelierFrancais-Direct.app</strong> 拖入<strong>应用程序</strong>文件夹，推出磁盘映像，再从应用程序文件夹打开应用。如果 macOS 阻止打开，请停止操作并联系支持。不要关闭或绕过 Gatekeeper。</p>
 
       <h3>开始学习</h3>
-      <p>Atelier v1 不设应用账户。内置课程可离线学习，学习进度和偏好设置保存在你使用的设备上。</p>
+      <p>无需 Atelier 账户或 iCloud，即可作为访客离线学习内置课程。访客的学习进度和偏好设置保存在本机，与 iCloud 学习档案分开。</p>
       <p>打开<strong>今日学习</strong>查看下一项学习活动。要重看快速指南，请打开<strong>设置 → 帮助 → 如何使用 Atelier</strong>。在 Mac 和宽屏布局的 iPad 上，可在侧边栏的<strong>应用 → 设置</strong>中找到它。在 Mac 上，也可以按 <kbd>⌘,</kbd> 打开设置。</p>
 
       <h3>从文件导入课程包</h3>
@@ -82,12 +104,28 @@
 
       <h3>在 GitHub 上浏览公开课程包</h3>
       <p>在<strong>学习库 → 浏览课程</strong>中，选择<strong>从 GitHub 下载</strong>即可浏览公开课程包。这项可选功能需要联网，但无需 GitHub 账户。预览课程包后，选择<strong>安装课程包</strong>将其添加到当前设备。如果 GitHub 暂不可用，仍可使用内置课程，或从设备上导入文件。</p>
+      <p>你可以选择在外部词典中查询。浏览器会打开词典网站，并将你要查的词发送给该网站。</p>
 
-      <h3>调整法语发音</h3>
+      <h3>使用设备语音</h3>
+      <p>Mac 直接下载版 1.0.0 (2) 和 TestFlight 1.0 (2) 只使用设备语音，不附带发音录音。要选择已安装的语音，请打开<strong>设置 → 原生法语发音</strong>。如果没有合适的语音，可以不使用音频继续学习，也可以打开<strong>法语语音设置</strong>查看下载步骤。下载后，返回 Atelier 并选择<strong>刷新已安装语音</strong>。</p>
+      <p>设备语音在等待播放和朗读期间，学习工具栏和设置中的速度选项都会变灰，无法使用。停止播放或等播放结束后，再更改速度并试听或重播。新速度在下次播放时生效；实际时长因所选语音而异。</p>
+
+      <h3>设置可选的 iCloud 同步</h3>
+      <p>在 Mac 直接下载版 1.0.0 (2) 和 TestFlight 1.0 (2) 中，Atelier 使用设备上已设置的 iCloud 账户。首次打开应用以及彻底退出后重新打开时，同步处于关闭状态，直到你在这台设备上选择开启。Atelier 会在启动时检查 iCloud 账户是否可用。同步开启前，<strong>设置 iCloud 同步</strong>和<strong>查看 iCloud 记录删除选项</strong>也可以读取已有的私有记录。检查不会合并数据、开启同步或上传本机学习记录。有关可同步的数据，请参阅<a href="https://franklixuefei.github.io/atelier-francais/privacy/">隐私政策</a>。</p>
+      <p>在设置中选择<strong>设置 iCloud 同步</strong>。如果没有记录，请选择<strong>准备记录</strong>，再另行选择<strong>开始同步</strong>，以启用新的 iCloud 学习档案。如果取消，同步仍处于关闭状态，已准备好的空白记录会保留。如果找到已有档案，请选择<strong>加入</strong>以与它同步，或选择<strong>取消</strong>以保持同步关闭。</p>
+      <p>重新加入同一档案且进度未被重置时，符合条件的新更改可以同步。较早的更改（包括等待加入时做出的更改）会保留在本机，除非你选择分享符合条件的记录。访客学习和已导入课程包的学习进度仍单独保留。在设置中选择<strong>查看可分享的较早记录</strong>，选中符合条件的更改，核对后确认。如果分享中断，且可以选择<strong>检查上一次分享</strong>，你可以检查分享是否已确认，而不必重新发送。</p>
+      <p>同步开启后，Atelier 会尝试发送符合条件的更改，并在你返回应用时检查更新。不保证更新会在后台送达。如果还未看到更新，请在设置中选择<strong>立即同步</strong>。</p>
+
+      <h3>关闭同步、重置进度或移除 iCloud 数据</h3>
+      <p>关闭<strong>与 iCloud 同步</strong>可停止此设备的同步，不会清除数据。已发送的写入仍可能完成。同步关闭时，<strong>仅在此设备重置学习进度</strong>只重置本机进度。同步开启时，可选择<strong>查看同步进度重置 → 重置同步进度</strong>来重置 iCloud 档案中的进度。两种重置都会保留收藏词汇和偏好设置。如果 iCloud 进度在其他设备上重置，可按提示选择<strong>从重置后的进度继续</strong>或<strong>保持离线</strong>。继续不会上传较早的学习记录。</p>
+      <p>要清除 iCloud 记录中的学习数据、已同步的偏好设置和收藏记录，请选择<strong>查看 iCloud 记录删除选项 → 从 iCloud 移除学习数据</strong>。同步关闭时也可以操作；确认后会关闭此设备上的同步。移除数据后，iCloud 中会留下一条仅含版本等信息的记录。此操作不会删除你的 Apple 账户，也不会远程清除设备上的副本或备份。如果 Atelier 无法确认某项中断的操作是否成功，请不要假定它已完成。确认此前的移除成功，并不表示记录目前仍为空。</p>
+
+      <h3>较早的 App Store 版本 1.0 (1)（无需账户）</h3>
+      <p>Atelier v1 不设应用账户。内置课程可离线学习，学习进度和偏好设置保存在你使用的设备上，不会跨设备同步。</p>
       <p>打开<strong>设置 → 原生法语发音</strong>，选择已安装的法语语音。如果设备上有 Thomas，法国法语的自动选项会优先使用它。语音安装由设备管理；部分单词可能使用内置的真人录音，而不是所选语音。内置真人录音在播放时可立即变速。设备语音在下次试听或重播时使用新设置，实际时长因所选语音而异。</p>
 
       <h3>导出备份或获取帮助</h3>
-      <p>在<strong>设置 → 你的数据</strong>中，选择<strong>导出学习备份</strong>。Atelier 可以导出学习数据的副本，但不能从该副本恢复数据。</p>
+      <p>在<strong>设置 → 你的数据</strong>中，选择<strong>导出此档案的学习备份</strong>（较早的版本为<strong>导出学习备份</strong>）。Atelier 可以导出学习数据的副本，但不能从该副本恢复数据。</p>
       <p><strong>支持邮箱：</strong><a href="mailto:frankvsense@gmail.com">frankvsense@gmail.com</a>。请告诉我们你的设备型号、系统版本、Atelier 版本，以及你原本预期的结果。请勿发送密码、验证码或完整的学习备份。</p>
     </section>
   </main>
