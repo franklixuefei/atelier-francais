@@ -49,7 +49,7 @@
 
     <section lang="en" aria-labelledby="english">
       <h2 id="english">English</h2>
-      <p>Use the instructions for your version of Atelier français. This guide covers the public Direct Mac 1.0.0 (2) release, TestFlight 1.0 (2) for iPhone, iPad, and Mac, and the earlier build listed below. TestFlight builds are available to testers, including external testers; they are not public App Store releases.</p>
+      <p>Use the instructions for your version of Atelier français. The public Direct Mac 1.0.0 (2) release and TestFlight 1.0 (2) are covered below, along with separate instructions for newer builds and the earlier account-free build. TestFlight is for beta testing, not public App Store releases.</p>
 
       <h3>Install the Direct Mac edition</h3>
       <p>Direct Mac requires macOS 14 or later and runs on Intel and Apple silicon. If the disk image for your version is published, get the signed, notarized <code>.dmg</code> only from the project’s official <a href="https://github.com/franklixuefei/atelier-francais-native/releases">GitHub Releases</a> page. Open it, drag <strong>AtelierFrancais-Direct.app</strong> to <strong>Applications</strong>, eject the disk image, and open the app from Applications. If macOS blocks it, stop and contact Support. Do not turn off or bypass Gatekeeper.</p>
@@ -58,9 +58,10 @@
       <p>You can study the included courses offline as a guest. You do not need an Atelier account or iCloud. Guest progress and preferences stay on the device where you study, separate from any iCloud study profile.</p>
       <p>Open <strong>Today</strong> to find your next activity. To see the Quick Guide again, open <strong>Settings → Help → How to use Atelier</strong>. On Mac and wide iPad, look under <strong>App → Settings</strong> in the sidebar. On Mac, you can also press <kbd>⌘,</kbd>.</p>
 
-      <h3>Choose what to study on iPhone or iPad (TestFlight 1.0 (3))</h3>
-      <p>In <strong>Settings → Study path</strong>, pick a different path to reveal <strong>Start today</strong> and <strong>Start next study day</strong>. To return to earlier saved work, expand <strong>Switch today’s lesson</strong> on <strong>Today</strong> and tap the earlier lesson. To schedule a specific lesson, open <strong>Choose next lesson</strong> on Today or beside Study path in Settings, tap a lesson, then tap <strong>Start here next study day</strong> in its preview. Goal changes after you start studying take effect on your next study day. A larger goal does not add words from later lessons to Today.</p>
-      <p>On <strong>Today</strong>, look beside or below the main study action for <strong>Learn more today</strong>. It first adds any unassigned words from your current lesson. Once those words are assigned, it offers separate extra practice if new words remain farther along today’s path. If you have reviewed some extra words and still have cards left, return to the same spot on Today that day and tap <strong>Resume extra practice</strong>. Extra practice stays on this device, does not sync or count toward Today, and does not advance your next lesson.</p>
+      <h3>Choose what to study on iPhone or iPad (TestFlight 1.0 (3) and 1.0 (4))</h3>
+      <p><strong>TestFlight 1.0 (4):</strong> On <strong>Today</strong>, tap the three-dot button (•••) beside the current lesson title. Tap <strong>Choose study path</strong>, open a path, then choose when to start it on its details screen. To schedule a lesson, tap <strong>Choose next lesson</strong>, open a lesson, then tap <strong>Start here next study day</strong> in its preview. If another lesson is saved for today, <strong>Switch today’s lesson</strong> opens a separate list with each lesson’s progress. Tap the earlier lesson to continue it. <strong>Resume</strong> and <strong>Learn more today</strong> stay on Today, outside the menu. The shortcuts in Settings still work.</p>
+      <p><strong>TestFlight 1.0 (3):</strong> In <strong>Settings → Study path</strong>, pick a different path to reveal <strong>Start today</strong> and <strong>Start next study day</strong>. To return to earlier saved work, expand <strong>Switch today’s lesson</strong> on <strong>Today</strong> and tap the earlier lesson. To schedule a specific lesson, open <strong>Choose next lesson</strong> on Today or beside Study path in Settings, tap a lesson, then tap <strong>Start here next study day</strong> in its preview.</p>
+      <p>In both builds, goal changes after you start studying take effect on your next study day. A larger goal does not add words from later lessons to Today. On <strong>Today</strong>, look beside or below the main study action for <strong>Learn more today</strong>. It first adds any unassigned words from your current lesson. Once those words are assigned, it offers separate extra practice if new words remain farther along today’s path. If you have reviewed some extra words and still have cards left, return to the same spot on Today that day and tap <strong>Resume extra practice</strong>. Extra practice stays on this device, does not sync or count toward Today, and does not advance your next lesson.</p>
 
       <h3>Add a course pack from Files</h3>
       <p>Go to <strong>Library → Browse Courses</strong>. Choose <strong>Import from Files</strong> for a compatible JSON file on your device. Preview the pack and choose <strong>Install pack</strong>. If it already comes with Atelier, look for its path under <strong>Learning paths</strong> instead.</p>
@@ -79,10 +80,11 @@
       <p>When you rejoin the same profile and its progress has not been reset, new eligible changes can sync. Earlier changes, including work you did while waiting to join, stay on this device unless you choose to share eligible work. Guest study and imported pack progress stay separate. Use <strong>Review earlier work to share</strong> in Settings to select eligible changes, review them, and confirm. If sharing is interrupted, <strong>Check previous Share</strong>, when available, checks for confirmation without sending it again.</p>
       <p>When sync is on, Atelier tries to send eligible changes and check for updates when you return to the app. It does not promise background delivery. If an update has not appeared, choose <strong>Sync now</strong> in Settings.</p>
 
-      <h3>Remembering sync (build 3)</h3>
-      <p>These instructions cover TestFlight 1.0 (3) on iPhone, iPad, and native Mac. The same behavior is planned for Direct Mac 1.0.1 (3), a private draft not available to users. If you use the public Direct Mac 1.0.0 (2) release, follow the build 2 instructions above.</p>
-      <p>Turn on sync for this installation even if you enabled it in build 2. To remember your choice after quitting, force quitting, or restarting, Atelier uses its own private storage in the local Keychain and a local verification record. It does not use iCloud Keychain or an exported study backup for this. On iPhone and iPad, set a device passcode if you want Atelier to remember your choice. If Atelier cannot save it securely, sync lasts only for the current app session.</p>
-      <p>If sync pauses and Atelier offers <strong>Check iCloud</strong>, choose it to verify the saved choice. Atelier may read the private iCloud study record. Guest edits made during the check are kept in the local guest profile. Sync resumes only if the device, installation, iCloud account, record, and study profile still match. A changed installation or version may require you to enable sync again. Eligible changes made under the same ongoing permission can still sync. Previously held work does not upload automatically; use the separate sharing option for eligible earlier work.</p>
+      <h3>Remembering sync (builds 3 and 4)</h3>
+      <p>These instructions apply to TestFlight 1.0 (3) and 1.0 (4) on iPhone, iPad, and native Mac. They also apply if your installed Direct Mac version is 1.0.2 (4). Direct Mac 1.0.1 (3) is not a public release. If you use the public Direct Mac 1.0.0 (2) release, follow the build 2 instructions above.</p>
+      <p>If you want to use sync after upgrading to build 4, including from build 3, open <strong>Settings → Set Up iCloud Sync</strong> and opt in again once on each device. The saved choice is tied to the app version and build. Reinstalling can also require you to opt in again. If you simply quit or restart, you do not need to opt in again as long as Atelier can verify your saved choice.</p>
+      <p>Your choice from build 2 does not carry over. To remember your choice after quitting, force quitting, or restarting, Atelier uses its own private storage in the local Keychain and a local verification record. It does not use iCloud Keychain or an exported study backup for this. On iPhone and iPad, set a device passcode if you want Atelier to remember your choice. If Atelier cannot save it securely, sync lasts only for the current app session.</p>
+      <p>If sync pauses and Atelier offers <strong>Check iCloud</strong>, choose it to verify the saved choice. Atelier may read the private iCloud study record. Guest edits made during the check are kept in the local guest profile. Sync resumes only if the device, installation, iCloud account, record, and study profile still match. Eligible changes made under the same ongoing permission can still sync. Previously held work does not upload automatically; use the separate sharing option for eligible earlier work.</p>
       <p>You can turn sync off in Settings even while offline. Wait for Atelier to finish removing the saved choice before quitting, and retry if prompted. In both Mac editions with this behavior, restoring a matching full snapshot of app data and local Keychain data to the same Mac can bring back an older On choice if Atelier cannot distinguish it from the original state. Check your sync setting after a restore.</p>
 
       <h3>Turn off sync, reset progress, or remove iCloud data</h3>
@@ -100,7 +102,7 @@
 
     <section lang="zh-Hans" aria-labelledby="simplified-chinese">
       <h2 id="simplified-chinese">使用帮助</h2>
-      <p>请按你使用的 Atelier français 版本查看说明。本指南适用于已公开发布的 Mac 直接下载版 1.0.0 (2)、iPhone、iPad 和 Mac 的 TestFlight 版本 1.0 (2)，以及下文列出的较早版本。TestFlight 版本仅供测试人员使用，包括外部测试人员，并非 App Store 公开版。</p>
+      <p>请按你使用的 Atelier français 版本查看说明。下文涵盖已公开发布的 Mac 直接下载版 1.0.0 (2) 和 TestFlight 版本 1.0 (2)，并为较新版本和早期无需账户的版本分别提供说明。TestFlight 仅用于测试，并非 App Store 公开发行渠道。</p>
 
       <h3>安装 Mac 直接下载版</h3>
       <p>Mac 直接下载版需要 macOS 14 或更高版本，支持 Intel 和 Apple 芯片。如果你的版本已发布磁盘映像，请仅从项目官方的 <a href="https://github.com/franklixuefei/atelier-francais-native/releases">GitHub Releases 页面</a>下载已签名并经 Apple 公证的 <code>.dmg</code>。打开映像，将 <strong>AtelierFrancais-Direct.app</strong> 拖入<strong>应用程序</strong>文件夹，推出磁盘映像，再从应用程序文件夹打开应用。如果 macOS 阻止打开，请停止操作并联系支持。不要关闭或绕过 Gatekeeper。</p>
@@ -109,9 +111,10 @@
       <p>无需 Atelier 账户或 iCloud，即可作为访客离线学习内置课程。访客的学习进度和偏好设置保存在本机，与 iCloud 学习档案分开。</p>
       <p>打开<strong>今日学习</strong>查看下一项学习活动。要重看快速指南，请打开<strong>设置 → 帮助 → 如何使用 Atelier</strong>。在 Mac 和宽屏布局的 iPad 上，可在侧边栏的<strong>应用 → 设置</strong>中找到它。在 Mac 上，也可以按 <kbd>⌘,</kbd> 打开设置。</p>
 
-      <h3>在 iPhone 或 iPad 上选择学习内容（TestFlight 1.0 (3)）</h3>
-      <p>在<strong>设置 → 学习路径</strong>中选一条不同的路径，即可看到<strong>今天开始</strong>和<strong>下个学习日开始</strong>。要继续之前保存的进度，请在<strong>今日学习</strong>展开<strong>切换今日课程</strong>，再点按之前的课程。要为下个学习日指定课程，请打开<strong>选择下节课</strong>；这个选项在今日学习中，也在设置的学习路径旁。点按一节课，再在预览中点按<strong>下个学习日从这里开始</strong>。开始学习后修改目标，要到下个学习日才会生效。提高目标不会把后续课程的单词加入今日学习。</p>
-      <p>在<strong>今日学习</strong>中，可在主学习按钮旁边或下方查找<strong>今天多学一点</strong>。它会先添加当前课程中尚未分配的单词。分配完本课词汇后，如果今天这条学习路径的后续课程还有新词，就会提供单独的额外练习。如果已复习了一些额外单词但还有词卡未完成，可以当天回到今日学习的同一位置，点按<strong>继续额外练习</strong>。额外练习仅保存在本机，不会同步，不计入今日学习，也不会推进下一课。</p>
+      <h3>在 iPhone 或 iPad 上选择学习内容（TestFlight 1.0 (3) 和 1.0 (4)）</h3>
+      <p><strong>TestFlight 1.0 (4)：</strong>在<strong>今日学习</strong>中，点按当前课程标题旁的三点按钮（•••）。点按<strong>选择学习路径</strong>，打开一条路径，再在详情页选择何时开始。要安排下节课，请点按<strong>选择下节课</strong>，打开一节课，再在预览中点按<strong>下个学习日从这里开始</strong>。如果今天还保存了其他课程，<strong>切换今日课程</strong>会打开单独的列表，显示各课的学习进度；点按之前的课程即可继续学习。继续学习和<strong>今天多学一点</strong>仍在今日学习页面上，不必打开菜单。设置中的快捷选项仍可使用。</p>
+      <p><strong>TestFlight 1.0 (3)：</strong>在<strong>设置 → 学习路径</strong>中选一条不同的路径，即可看到<strong>今天开始</strong>和<strong>下个学习日开始</strong>。要继续之前保存的进度，请在<strong>今日学习</strong>展开<strong>切换今日课程</strong>，再点按之前的课程。要为下个学习日指定课程，请打开<strong>选择下节课</strong>；这个选项在今日学习中，也在设置的学习路径旁。点按一节课，再在预览中点按<strong>下个学习日从这里开始</strong>。</p>
+      <p>在两个构建版本中，开始学习后修改目标，都要到下个学习日才会生效。提高目标不会把后续课程的单词加入今日学习。在<strong>今日学习</strong>中，可在主学习按钮旁边或下方查找<strong>今天多学一点</strong>。它会先添加当前课程中尚未分配的单词。分配完本课词汇后，如果今天这条学习路径的后续课程还有新词，就会提供单独的额外练习。如果已复习了一些额外单词但还有词卡未完成，可以当天回到今日学习的同一位置，点按<strong>继续额外练习</strong>。额外练习仅保存在本机，不会同步，不计入今日学习，也不会推进下一课。</p>
 
       <h3>从文件导入课程包</h3>
       <p>打开<strong>学习库 → 浏览课程</strong>，选择<strong>从文件导入</strong>并选中设备上兼容的 JSON 文件。预览课程包后，选择<strong>安装课程包</strong>。如果该课程包已经随 Atelier 提供，请改在<strong>学习路径</strong>中查找对应路径。</p>
@@ -130,10 +133,11 @@
       <p>重新加入同一档案且进度未被重置时，符合条件的新更改可以同步。较早的更改（包括等待加入时做出的更改）会保留在本机，除非你选择分享符合条件的记录。访客学习和已导入课程包的学习进度仍单独保留。在设置中选择<strong>查看可分享的较早记录</strong>，选中符合条件的更改，核对后确认。如果分享中断，且可以选择<strong>检查上一次分享</strong>，你可以检查分享是否已确认，而不必重新发送。</p>
       <p>同步开启后，Atelier 会尝试发送符合条件的更改，并在你返回应用时检查更新。不保证更新会在后台送达。如果还未看到更新，请在设置中选择<strong>立即同步</strong>。</p>
 
-      <h3>记住同步选择（构建版本 3）</h3>
-      <p>本节说明适用于 iPhone、iPad 和原生 Mac 的 TestFlight 版本 1.0 (3)。Mac 直接下载版 1.0.1 (3) 计划采用相同的行为，但目前仅为私有草稿，尚未向用户提供。如使用已公开发布的 Mac 直接下载版 1.0.0 (2)，请参照上文构建版本 2 的说明。</p>
-      <p>即使在构建版本 2 中开启过同步，也需要为本次安装重新开启。Atelier 使用本机钥匙串中仅供本应用访问的存储空间和一份本地验证记录，在正常退出、强制退出应用或重启设备后记住选择。此功能不使用 iCloud 钥匙串或导出的学习备份。在 iPhone 和 iPad 上，如需记住选择，请设置设备密码。如果 Atelier 无法安全保存选择，开启同步仅在本次使用应用期间有效。</p>
-      <p>如果同步暂停且 Atelier 提供<strong>检查 iCloud</strong>选项，请选择该选项来验证已保存的选择。Atelier 可能会读取私有 iCloud 学习记录。检查期间以访客身份作出的更改会保留在本机访客档案中。只有设备、安装、iCloud 账户、学习记录和档案仍然匹配时才会恢复同步。安装或版本发生变化时，可能需要重新开启同步。同一次授权持续有效期间作出的符合条件的更改仍可同步。此前留在本机、暂不共享的记录不会自动上传；要共享符合条件的较早记录，请使用单独的分享选项。</p>
+      <h3>记住同步选择（构建版本 3 和 4）</h3>
+      <p>本节说明适用于 iPhone、iPad 和原生 Mac 的 TestFlight 版本 1.0 (3) 和 1.0 (4)。如果你安装的是 Mac 直接下载版 1.0.2 (4)，本节也适用。Mac 直接下载版 1.0.1 (3) 并未公开发布。如使用已公开发布的 Mac 直接下载版 1.0.0 (2)，请参照上文构建版本 2 的说明。</p>
+      <p>升级到构建版本 4 后（包括从构建版本 3 升级），如果想使用同步，请在每台设备上打开<strong>设置 → 设置 iCloud 同步</strong>，重新开启一次。已保存的选择与应用版本号和构建编号绑定。重新安装应用也可能需要再次开启。如果只是退出应用或重启设备，只要 Atelier 能验证已保存的选择，就无需重新开启。</p>
+      <p>构建版本 2 中的选择不会沿用。Atelier 使用本机钥匙串中仅供本应用访问的存储空间和一份本地验证记录，在正常退出、强制退出应用或重启设备后记住选择。此功能不使用 iCloud 钥匙串或导出的学习备份。在 iPhone 和 iPad 上，如需记住选择，请设置设备密码。如果 Atelier 无法安全保存选择，开启同步仅在本次使用应用期间有效。</p>
+      <p>如果同步暂停且 Atelier 提供<strong>检查 iCloud</strong>选项，请选择该选项来验证已保存的选择。Atelier 可能会读取私有 iCloud 学习记录。检查期间以访客身份作出的更改会保留在本机访客档案中。只有设备、安装、iCloud 账户、学习记录和档案仍然匹配时才会恢复同步。同一次授权持续有效期间作出的符合条件的更改仍可同步。此前留在本机、暂不共享的记录不会自动上传；要共享符合条件的较早记录，请使用单独的分享选项。</p>
       <p>即使没有网络连接，也可以在设置中关闭同步。请等 Atelier 完成移除已保存的选择后再退出应用；如有提示，请重试。在采用此行为的两个 Mac 版本中，如果在同一台 Mac 上恢复一份完整快照，其中的应用数据和本地钥匙串数据彼此匹配，而 Atelier 无法区分恢复后的状态与原先的状态，则可能恢复较早的「开启」选择。恢复后请检查同步设置。</p>
 
       <h3>关闭同步、重置进度或移除 iCloud 数据</h3>
