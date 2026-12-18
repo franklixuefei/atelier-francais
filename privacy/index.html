@@ -48,15 +48,23 @@
 
     <section lang="en" aria-labelledby="english">
       <h2 id="english">English</h2>
-      <p><strong>Effective date:</strong> <time datetime="2026-12-16">December 16, 2026</time></p>
-      <p>This policy explains how Atelier français handles information when you study as a guest or choose to sync with iCloud. The sync sections apply to Direct Mac 1.0.0 (2) and the internal TestFlight 1.0 (2) builds for iPhone, iPad, and Mac. The TestFlight builds are not public App Store releases.</p>
+      <p><strong>Effective date for build 2:</strong> <time datetime="2026-12-16">December 16, 2026</time></p>
+      <p>This policy explains how Atelier français handles information when you study as a guest or choose to sync with iCloud. The sync sections cover the public Direct Mac 1.0.0 (2) release and TestFlight 1.0 (2) for iPhone, iPad, and Mac. TestFlight builds are available to testers, including external testers; they are not public App Store releases. The section marked build 3 describes that build separately.</p>
 
       <h3>Studying offline</h3>
       <p>You can study included courses offline as a guest, without an Atelier account or iCloud. Guest progress and preferences stay on your device and do not move into your iCloud study profile. These builds do not include pronunciation recordings. Device Voice uses a French voice installed on your device, works offline once the voice is installed, and does not need a microphone. Your voice selection stays on this device.</p>
 
-      <h3>What happens before you turn on iCloud sync</h3>
-      <p>Sync uses the iCloud account already set up on your device. There is no Atelier login, separate Sign in with Apple, or Atelier-operated sync server. Sync is off on first launch and after you fully quit and reopen the app. Even while sync is off, Atelier checks whether iCloud is available. If available, Apple provides an account identifier specific to Atelier’s iCloud storage, not your name or email address. Atelier uses it to identify the private record to look for. Opening Atelier or returning to it while sync is off does not by itself read your study record.</p>
+      <h3>How iCloud sync starts</h3>
+      <p>Sync uses the iCloud account already set up on your device. There is no Atelier login, separate Sign in with Apple, or Atelier-operated sync server. Even with sync off, Atelier checks whether iCloud is available. If available, Apple provides an account identifier specific to Atelier’s iCloud storage, not your name or email address. Atelier uses it to identify the private record to look for.</p>
+      <p><strong>Build 2:</strong> Sync is off on first launch and after you fully quit and reopen Atelier. Opening or returning to the app with sync off does not by itself read your study record.</p>
       <p>When you choose <strong>Set Up iCloud Sync</strong> or <strong>Review iCloud record removal</strong>, Atelier can read the existing record and the study data it contains, even while sync is off. The check does not merge data, turn on sync, or upload local work. If no record exists, <strong>Prepare Record</strong> creates a blank one in your private iCloud database, managed by Apple. <strong>Start Sync</strong> is a separate choice; cancelling leaves the blank record in iCloud.</p>
+
+      <h3>Remembering your sync choice (build 3)</h3>
+      <p>This section covers TestFlight 1.0 (3) on iPhone, iPad, and native Mac. The same behavior is planned for Direct Mac 1.0.1 (3), a private draft not available to users. The public Direct Mac 1.0.0 (2) release still uses the build 2 behavior above.</p>
+      <p>Sync starts off until you explicitly enable it for that installation. Your choice in build 2 does not carry over. Atelier uses its own private, device-local Keychain storage and a local verification record to remember your choice after you quit, force quit, or restart. It does not use iCloud Keychain or include your choice in exported study backups. An iPhone or iPad needs a device passcode for Atelier to remember your choice. If Atelier cannot save the choice securely, sync lasts only for the current app session.</p>
+      <p>When you return to Atelier, it may read your private iCloud study record to verify that the device, installation, iCloud account, record, and study profile still match. Sync may pause and ask you to choose <strong>Check iCloud</strong>. Guest edits made during the check stay in the local guest profile. A change to the installation or to the version linked to your saved choice may require you to opt in again. Eligible changes made under the same ongoing permission can sync when it resumes. Work already held on this device is not uploaded just because sync resumed.</p>
+      <p>You can turn sync off without an internet connection. Wait for Atelier to finish removing the saved choice before quitting, and retry if prompted. In both Mac editions with this behavior, restoring a matching full snapshot of app data and local Keychain data to the same Mac could restore an older On choice if Atelier cannot distinguish that snapshot from the original state.</p>
+      <p>On iPhone and iPad, the separate extra practice offered by <strong>Learn more today</strong> stays on this device and does not sync. This is separate from adding unassigned words from the current lesson to Today.</p>
 
       <h3>What sync can store in iCloud</h3>
       <p>With sync on, Atelier can store selected settings (language, theme, goals, eligible learning paths, and playback speed) and activity from supported built-in lessons in your private iCloud database. That activity can include dated vocabulary history, lesson and exercise references, checked verb results (whether an answer was correct), lesson-text reading marks, and eligible Today and next-day study choices. Typed answers, drafts, notes, generated personal reading and its progress, and imported course packs and their progress are not synced.</p>
@@ -90,15 +98,23 @@
 
     <section lang="zh-Hans" aria-labelledby="simplified-chinese">
       <h2 id="simplified-chinese">隐私政策</h2>
-      <p><strong>生效日期：</strong><time datetime="2026-12-16">2026年12月16日</time></p>
-      <p>本政策说明你以访客身份学习或选择使用 iCloud 同步时，Atelier français 如何处理信息。同步部分适用于 Mac 直接下载版 1.0.0 (2)，以及 iPhone、iPad 和 Mac 的 TestFlight 内部测试版 1.0 (2)。这些 TestFlight 版本尚未在 App Store 公开发布。</p>
+      <p><strong>构建版本 2 的生效日期：</strong><time datetime="2026-12-16">2026年12月16日</time></p>
+      <p>本政策说明你以访客身份学习或选择使用 iCloud 同步时，Atelier français 如何处理信息。同步部分适用于已公开发布的 Mac 直接下载版 1.0.0 (2)，以及 iPhone、iPad 和 Mac 的 TestFlight 版本 1.0 (2)。TestFlight 版本仅供测试人员使用，包括外部测试人员，并非 App Store 公开版。下文另设一节说明构建版本 3。</p>
 
       <h3>离线学习</h3>
       <p>无需 Atelier 账户或 iCloud，即可作为访客离线学习内置课程。访客的学习进度和偏好设置保存在本机，不会转入 iCloud 学习档案。这些版本不附带发音录音。设备语音使用本机已安装的法语语音；安装语音后可离线播放，无需麦克风。所选语音仅保存在本机。</p>
 
-      <h3>开启 iCloud 同步之前</h3>
-      <p>同步使用设备上已设置的 iCloud 账户。无需登录 Atelier，也无需单独使用「通过 Apple 登录」。Atelier 不运营同步服务器。首次打开应用以及彻底退出后重新打开时，同步处于关闭状态。即使同步关闭，Atelier 也会检查 iCloud 是否可用。如果可用，Apple 会提供一个仅用于 Atelier 的 iCloud 存储空间的账户标识符，而不是你的姓名或邮箱地址。Atelier 用它确定要查找哪条私有记录。同步关闭时，仅打开应用或返回应用不会读取学习记录。</p>
+      <h3>iCloud 同步如何开始</h3>
+      <p>同步使用设备上已设置的 iCloud 账户。无需登录 Atelier，也无需单独使用「通过 Apple 登录」。Atelier 不运营同步服务器。即使同步关闭，Atelier 也会检查 iCloud 是否可用。如果可用，Apple 会提供一个仅用于 Atelier 的 iCloud 存储空间的账户标识符，而不是你的姓名或邮箱地址。Atelier 用它确定要查找哪条私有记录。</p>
+      <p><strong>构建版本 2：</strong>首次打开 Atelier，以及彻底退出后重新打开时，同步处于关闭状态。同步关闭时，仅打开应用或返回应用不会读取学习记录。</p>
       <p>选择<strong>设置 iCloud 同步</strong>或<strong>查看 iCloud 记录删除选项</strong>时，即使同步关闭，Atelier 也可以读取已有记录及其中的学习数据。检查不会合并数据、开启同步或上传本机学习记录。如果没有记录，<strong>准备记录</strong>会在你由 Apple 管理的私有 iCloud 数据库中创建一条空白记录。<strong>开始同步</strong>需要另行确认；取消后，空白记录仍保留在 iCloud 中。</p>
+
+      <h3>记住同步选择（构建版本 3）</h3>
+      <p>本节适用于 iPhone、iPad 和原生 Mac 的 TestFlight 版本 1.0 (3)。Mac 直接下载版 1.0.1 (3) 计划采用相同的行为，但目前仅为私有草稿，尚未向用户提供。已公开发布的 Mac 直接下载版 1.0.0 (2) 仍按上文构建版本 2 的说明运行。</p>
+      <p>同步默认关闭，直到你明确为本次安装开启。构建版本 2 中的选择不会沿用。Atelier 使用本机钥匙串中仅供本应用访问的存储空间，以及一份本地验证记录，在正常退出、强制退出应用或重启设备后记住你的选择。Atelier 不使用 iCloud 钥匙串存储此选择，也不会把它放入导出的学习备份。iPhone 或 iPad 需要设置设备密码才能记住选择。如果无法安全保存，开启同步仅在本次使用应用期间有效。</p>
+      <p>返回 Atelier 时，应用可能会读取私有 iCloud 学习记录，以确认设备、安装、iCloud 账户、学习记录和档案仍然匹配。同步可能暂停，并提示你选择<strong>检查 iCloud</strong>。检查期间以访客身份作出的更改会保留在本机访客档案中。如果安装发生变化，或与你保存的选择关联的版本发生变化，你可能需要重新开启同步。在同一次授权持续有效期间，符合条件的更改可在恢复同步后上传。此前留在本机、暂不共享的记录不会仅因恢复同步而上传。</p>
+      <p>没有网络连接时，也可以关闭同步。请等 Atelier 完成移除已保存的选择后再退出应用；如有提示，请重试。采用此行为的两个 Mac 版本均有一个例外：如果在同一台 Mac 上恢复一份完整快照，其中的应用数据和本地钥匙串数据彼此匹配，而 Atelier 无法区分恢复后的状态与原先的状态，则可能恢复较早的「开启」选择。</p>
+      <p>在 iPhone 和 iPad 上，通过<strong>今天多学一点</strong>进入的单独额外练习仅保存在本机，不会同步。这与把当前课程中尚未分配的单词加入今日学习不同。</p>
 
       <h3>同步时可以在 iCloud 中存储哪些信息</h3>
       <p>开启同步后，Atelier 可以在你的私有 iCloud 数据库中存储部分设置（语言、主题、学习目标、符合条件的学习路径和播放速度）和所支持的内置课程的学习记录。学习记录可包括带日期的词汇学习记录、课程和练习的引用、已检查的动词练习结果（答案是否正确）、课程文本的已读标记，以及符合条件的今日和次日学习选择。你输入的答案、草稿、笔记、生成的个性化阅读内容及其进度，以及导入的课程包及其进度均不会同步。</p>
